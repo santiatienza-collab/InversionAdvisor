@@ -1,5 +1,5 @@
 {
-  "generatedAtEpochMillis": 1797973820239,
+  "generatedAtEpochMillis": 1797990745246,
   "indexName": "IBEX35",
   "totalSymbols": 35,
   "symbolsWithData": 35,
@@ -12,7 +12,7 @@
       "indexName": "IBEX35",
       "rsi14": 37.737399931564255,
       "volumeRatio": 0.1564067666888744,
-      "dailyVolumeRatio": 0.5790103689160053,
+      "dailyVolumeRatio": 1.2539570010479015,
       "isUptrend": false,
       "isBuyOpportunity": true,
       "exhaustionConfidence": 85,
@@ -29,7 +29,7 @@
       "recentLowDate": "2026-12-13T23:00:00Z",
       "recoveryProgressToResistancePercent": 15.6614139353704,
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 36.35,
+      "sectorAveragePe": 36.36,
       "isSectorInFavor": true,
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
@@ -115,7 +115,7 @@
       "indexName": "IBEX35",
       "rsi14": 54.02241110981038,
       "volumeRatio": 0.1574618507559096,
-      "dailyVolumeRatio": 0.6043017476615552,
+      "dailyVolumeRatio": 2.229523291540647,
       "isUptrend": true,
       "trendQuality": 0.817824900131815,
       "yearChangePercent": 79.6837580935259,
@@ -134,7 +134,7 @@
       "recentLowDate": "2026-12-13T23:00:00Z",
       "recoveryProgressToResistancePercent": 42.06083862123182,
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 10.97,
+      "sectorAveragePe": 10.96,
       "isSectorInFavor": false,
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
@@ -220,7 +220,7 @@
       "indexName": "IBEX35",
       "rsi14": 56.93203562611233,
       "volumeRatio": 0.6273588928329685,
-      "dailyVolumeRatio": 1.9134822425909954,
+      "dailyVolumeRatio": 1.8940963154683828,
       "isUptrend": true,
       "trendQuality": 0.7711015504744958,
       "yearChangePercent": 35.57240993373296,
@@ -248,7 +248,7 @@
       "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): alcista en los últimos 3 meses, coincide con la tendencia alcista de largo plazo (52 semanas) — puntúa solo ahí, para no contar dos veces. RSI: RSI en zona neutra (57). Riesgo (volatilidad): volatilidad propia 1.51x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 63% de su media, MACD alcista.",
       "penaltyWarnings": [],
       "bonusWarnings": [
-        "Supera claramente al S&P 500 en el último año (+28.9 puntos) +10",
+        "Supera claramente al S&P 500 en el último año (+28.8 puntos) +10",
         "Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10"
       ],
       "factors": [
@@ -299,7 +299,7 @@
       "riskBreakdown": [
         "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 63% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+28.9 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10 → 45.0 pasa a 65.0",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+28.8 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10 → 45.0 pasa a 65.0",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -311,7 +311,7 @@
       "indexName": "IBEX35",
       "rsi14": 66.92161276961133,
       "volumeRatio": 0.29195490728983187,
-      "dailyVolumeRatio": 1.146947530064026,
+      "dailyVolumeRatio": 3.0950216292393606,
       "isUptrend": true,
       "trendQuality": 0.7986664770068589,
       "yearChangePercent": 29.784682079416747,
@@ -400,12 +400,12 @@
       "sectorEtf": "XLU",
       "sectorName": "Utilities",
       "indexName": "IBEX35",
-      "rsi14": 64.30509042983853,
+      "rsi14": 64.30508944904628,
       "volumeRatio": 0.13477640550765782,
-      "dailyVolumeRatio": 0.5997801413565245,
+      "dailyVolumeRatio": 3.6130565905385836,
       "isUptrend": true,
-      "trendQuality": 0.9264486478353995,
-      "yearChangePercent": 31.370649234482766,
+      "trendQuality": 0.9264486621918085,
+      "yearChangePercent": 31.370659677851066,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
       "hasNegativeTrailingEarnings": false,
@@ -414,9 +414,9 @@
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.29386086179393955,
+      "stockVolatilityRatio": 0.29386078366320273,
       "percentFromYearHigh": -2.716052551455437,
-      "macdHistogram": 0.05897249939215876,
+      "macdHistogram": 0.05897252494137062,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -430,7 +430,7 @@
       "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): alcista en los últimos 3 meses, coincide con la tendencia alcista de largo plazo (52 semanas) — puntúa solo ahí, para no contar dos veces. RSI: RSI en zona neutra (64). Riesgo (volatilidad): volatilidad propia 0.29x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 13% de su media, MACD alcista.",
       "penaltyWarnings": [],
       "bonusWarnings": [
-        "Supera claramente al S&P 500 en el último año (+24.7 puntos) +10",
+        "Supera claramente al S&P 500 en el último año (+24.6 puntos) +10",
         "Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10"
       ],
       "factors": [
@@ -481,7 +481,7 @@
       "riskBreakdown": [
         "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 13% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+24.7 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10 → 45.0 pasa a 65.0",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+24.6 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10 → 45.0 pasa a 65.0",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -493,7 +493,7 @@
       "indexName": "IBEX35",
       "rsi14": 64.65624974200813,
       "volumeRatio": 0.192778045119012,
-      "dailyVolumeRatio": 0.8948041884159654,
+      "dailyVolumeRatio": 1.4040701539649667,
       "isUptrend": true,
       "trendQuality": 0.6872054457986547,
       "yearChangePercent": 36.94480074727613,
@@ -584,14 +584,14 @@
       "indexName": "IBEX35",
       "rsi14": 52.60438458837664,
       "volumeRatio": 1.1801443951156365,
-      "dailyVolumeRatio": 3.7866660231942184,
+      "dailyVolumeRatio": 1.673362201698758,
       "isUptrend": true,
       "trendQuality": 0.8679905141189233,
       "yearChangePercent": 27.293273464572387,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 33.59,
+      "sectorAveragePe": 33.57,
       "isSectorInFavor": false,
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
@@ -677,7 +677,7 @@
       "indexName": "IBEX35",
       "rsi14": 59.066989717454454,
       "volumeRatio": 0.17626470308323683,
-      "dailyVolumeRatio": 0.6661230516045036,
+      "dailyVolumeRatio": 4.404318527245031,
       "isUptrend": false,
       "isBuyOpportunity": true,
       "exhaustionConfidence": 85,
@@ -779,9 +779,9 @@
       "sectorEtf": "XLU",
       "sectorName": "Utilities",
       "indexName": "IBEX35",
-      "rsi14": 67.94688214999613,
+      "rsi14": 67.94688263006248,
       "volumeRatio": 0.12410492208822382,
-      "dailyVolumeRatio": 0.4406798413188791,
+      "dailyVolumeRatio": 1.6106762158509478,
       "isUptrend": true,
       "trendQuality": 0.5515955248962987,
       "yearChangePercent": 15.783897712305645,
@@ -797,7 +797,7 @@
       "percentFromYearHigh": -1.0495644850119652,
       "nearestSupportPercent": 19.390054822029793,
       "candlestickPattern": "HAMMER",
-      "macdHistogram": 0.13809274553914563,
+      "macdHistogram": 0.13809273883657835,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -876,7 +876,7 @@
       "indexName": "IBEX35",
       "rsi14": 59.90025606357079,
       "volumeRatio": 0.1419582934616874,
-      "dailyVolumeRatio": 0.5440195422288029,
+      "dailyVolumeRatio": 2.622494763291126,
       "isUptrend": true,
       "trendQuality": 0.915461191385589,
       "yearChangePercent": 45.47730316881701,
@@ -891,7 +891,7 @@
       "stockVolatilityRatio": 0.30793331706050237,
       "percentFromYearHigh": -4.770166552234017,
       "nearestSupportPercent": 7.0127462312491815,
-      "macdHistogram": -0.29622483809197675,
+      "macdHistogram": -0.2962248370010607,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -905,7 +905,7 @@
       "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (60). Riesgo (volatilidad): volatilidad propia 0.31x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 14% de su media, MACD bajista.",
       "penaltyWarnings": [],
       "bonusWarnings": [
-        "Supera claramente al S&P 500 en el último año (+38.8 puntos) +10",
+        "Supera claramente al S&P 500 en el último año (+38.7 puntos) +10",
         "Tendencia alcista clara confirmada (largo plazo, 52 semanas) +10"
       ],
       "factors": [
@@ -956,7 +956,7 @@
         "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
         "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 14% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+38.8 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) +10 → 37.5 pasa a 57.5",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+38.7 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) +10 → 37.5 pasa a 57.5",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -968,7 +968,7 @@
       "indexName": "IBEX35",
       "rsi14": 48.65453000956119,
       "volumeRatio": 0.4122477838915105,
-      "dailyVolumeRatio": 1.60996944789989,
+      "dailyVolumeRatio": 3.812715632418512,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "exhaustionConfidence": 85,
@@ -985,7 +985,7 @@
       "recentLowDate": "2026-12-06T23:00:00Z",
       "recoveryProgressToResistancePercent": 33.33332658404594,
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 17.34,
+      "sectorAveragePe": 17.35,
       "isSectorInFavor": false,
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
@@ -1069,11 +1069,11 @@
       "indexName": "IBEX35",
       "rsi14": 58.99504656517505,
       "volumeRatio": 0.16218319395148217,
-      "dailyVolumeRatio": 0.7016595128810524,
+      "dailyVolumeRatio": 3.8471410378432607,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 33.59,
+      "sectorAveragePe": 33.57,
       "isSectorInFavor": false,
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
@@ -1155,7 +1155,7 @@
       "indexName": "IBEX35",
       "rsi14": 59.69770369156868,
       "volumeRatio": 0.23011245000068348,
-      "dailyVolumeRatio": 1.1137811246629707,
+      "dailyVolumeRatio": 2.0911403810343057,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "hasNegativeTrailingEarnings": false,
@@ -1239,9 +1239,9 @@
       "sectorEtf": "XLF",
       "sectorName": "Banca / Finanzas",
       "indexName": "IBEX35",
-      "rsi14": 47.5657800796476,
+      "rsi14": 47.56577990445709,
       "volumeRatio": 0.14321872150209317,
-      "dailyVolumeRatio": 0.6127253163112322,
+      "dailyVolumeRatio": 1.5208602329183378,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "exhaustionConfidence": 70,
@@ -1265,7 +1265,7 @@
       "stockVolatilityRatio": 0.21002580090876236,
       "percentFromYearHigh": -10.520537561139143,
       "nearestResistancePercent": 11.15221633728342,
-      "macdHistogram": -0.02808470772182703,
+      "macdHistogram": -0.02808470680232013,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -1339,9 +1339,9 @@
       "sectorEtf": "XLF",
       "sectorName": "Banca / Finanzas",
       "indexName": "IBEX35",
-      "rsi14": 44.31958316408215,
+      "rsi14": 44.31958354797773,
       "volumeRatio": 0.12041263123191845,
-      "dailyVolumeRatio": 0.5423798229366426,
+      "dailyVolumeRatio": 3.2641082230066383,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "exhaustionConfidence": 70,
@@ -1366,7 +1366,7 @@
       "percentFromYearHigh": -18.693977642740943,
       "nearestResistancePercent": 22.33590591778734,
       "candlestickPattern": "DOJI",
-      "macdHistogram": -0.1551253831069478,
+      "macdHistogram": -0.1551253927596627,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -1442,7 +1442,7 @@
       "indexName": "IBEX35",
       "rsi14": 59.10622268996488,
       "volumeRatio": 0.12756629142725695,
-      "dailyVolumeRatio": 0.587350676641374,
+      "dailyVolumeRatio": 2.1925485806643366,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "exhaustionConfidence": 60,
@@ -1456,7 +1456,7 @@
       "recentLow": 3.8320000171661377,
       "recentLowDate": "2026-10-04T22:00:00Z",
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 33.59,
+      "sectorAveragePe": 33.57,
       "isSectorInFavor": false,
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
@@ -1478,7 +1478,7 @@
       "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia claramente alcista en los últimos 3 meses. RSI: RSI en zona neutra (59). Riesgo (volatilidad): volatilidad propia 0.03x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 13% de su media, MACD alcista.",
       "penaltyWarnings": [],
       "bonusWarnings": [
-        "Ha caído bastante menos que su propio sector (33.7 puntos de diferencia)"
+        "Ha caído bastante menos que su propio sector (33.6 puntos de diferencia)"
       ],
       "factors": [
         {
@@ -1528,7 +1528,7 @@
       "riskBreakdown": [
         "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 13% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Ha caído bastante menos que su propio sector (33.7 puntos de diferencia) → 52.5 pasa a 52.5",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Ha caído bastante menos que su propio sector (33.6 puntos de diferencia) → 52.5 pasa a 52.5",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -1540,7 +1540,7 @@
       "indexName": "IBEX35",
       "rsi14": 61.02258684037056,
       "volumeRatio": 0.2518926436241653,
-      "dailyVolumeRatio": 1.010840988981774,
+      "dailyVolumeRatio": 1.8485865709921852,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "hasNegativeTrailingEarnings": false,
@@ -1630,7 +1630,7 @@
       "indexName": "IBEX35",
       "rsi14": 62.05372671468243,
       "volumeRatio": 0.11243674116056165,
-      "dailyVolumeRatio": 0.45766830660947466,
+      "dailyVolumeRatio": 3.976626114190109,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "hasNegativeTrailingEarnings": false,
@@ -1711,109 +1711,6 @@
       ]
     },
     {
-      "symbol": "COL.MC",
-      "name": "Inmobiliaria Colonial",
-      "sectorEtf": "XLRE",
-      "sectorName": "Inmobiliario",
-      "indexName": "IBEX35",
-      "rsi14": 47.39729528128633,
-      "volumeRatio": 0.15511729676694805,
-      "dailyVolumeRatio": 0.5620306578701788,
-      "isUptrend": false,
-      "isBuyOpportunity": false,
-      "exhaustionConfidence": 65,
-      "exhaustionReasons": [
-        "Caída de 16.4%% desde el máximo reciente (2026-07-05T22:00:00Z)",
-        "En el mínimo del 2026-10-04 el RSI llegó a sobreventa (35) — no es el RSI de ahora, que puede ser distinto",
-        "Ya recuperado un 46% del camino hacia la próxima resistencia (5.32)"
-      ],
-      "declinePercentFromRecentHigh": -16.382607169773266,
-      "nextResistanceTarget": 5.318273434729544,
-      "recentHigh": 5.75,
-      "recentLow": 4.808000087738037,
-      "recentLowDate": "2026-10-04T22:00:00Z",
-      "recoveryProgressToResistancePercent": 46.44569228497304,
-      "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 36.35,
-      "isSectorInFavor": true,
-      "hchState": "FORMING",
-      "doubleTopBottomPattern": "NONE",
-      "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.12781562257343315,
-      "percentFromYearHigh": -12.260868238366168,
-      "nearestSupportPercent": 4.598614648664118,
-      "nearestResistancePercent": 5.416716636332453,
-      "macdHistogram": -0.006195024375853328,
-      "shortTermBullish": false,
-      "declineAccelerating": false,
-      "momentumPriceDivergence": "NONE",
-      "shortTermFlagPattern": "NONE",
-      "longTermFlagPattern": "NONE",
-      "consolidatedBearishMonthsCount": 4,
-      "combinedScore": 45.5,
-      "rewardScore": 30.0,
-      "riskScore": 25.0,
-      "ratingOutOf10": 5,
-      "summary": "Macrotendencia: sector líder, en rotación favorable. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (47). Riesgo (volatilidad): volatilidad propia 0.13x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 16% de su media, MACD bajista.",
-      "penaltyWarnings": [
-        "Patrón de Hombro-Cabeza-Hombro en Formación -7"
-      ],
-      "bonusWarnings": [
-        "Ha caído bastante menos que su propio sector (19.4 puntos de diferencia)"
-      ],
-      "factors": [
-        {
-          "label": "Macrotendencia",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Tendencia (corto plazo, 3 meses)",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "RSI",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Valoración PER",
-          "grade": "UNKNOWN",
-          "valueText": "—"
-        },
-        {
-          "label": "Riesgo (volatilidad)",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Giro",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Volumen / MACD",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        }
-      ],
-      "rewardBreakdown": [
-        "Macrotendencia (peso 15%): sector líder, en rotación favorable → valor 1.0 × 15% = +15.00 pts",
-        "RSI (peso 15%): RSI en zona neutra (47) → valor 1.0 × 15% = +15.00 pts",
-        "Valoración PER (peso 15%): sin dato, no puntúa",
-        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.13x lo habitual → valor 0.0 × 15% = +0.00 pts",
-        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
-        "PUNTUACIÓN TOTAL (0-100) = (0.05 + 1) × 50 = 52.5"
-      ],
-      "riskBreakdown": [
-        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
-        "Volumen / MACD (peso 10%): volumen 16% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Patrón de Hombro-Cabeza-Hombro en Formación -7; Ha caído bastante menos que su propio sector (19.4 puntos de diferencia) → 52.5 pasa a 45.5",
-        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
-      ]
-    },
-    {
       "symbol": "ROVI.MC",
       "name": "Laboratorios Rovi",
       "sectorEtf": "XLV",
@@ -1821,7 +1718,7 @@
       "indexName": "IBEX35",
       "rsi14": 63.56081993408883,
       "volumeRatio": 0.15377337942462999,
-      "dailyVolumeRatio": 0.9467446780164132,
+      "dailyVolumeRatio": 1.007719932741787,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "exhaustionConfidence": 45,
@@ -1920,7 +1817,7 @@
       "indexName": "IBEX35",
       "rsi14": 49.45620660254118,
       "volumeRatio": 0.1254632137812487,
-      "dailyVolumeRatio": 0.567175960840904,
+      "dailyVolumeRatio": 1.7231748611982025,
       "isUptrend": true,
       "trendQuality": 0.7469299356904278,
       "yearChangePercent": 20.64096373362765,
@@ -2029,7 +1926,7 @@
       "indexName": "IBEX35",
       "rsi14": 60.037957221321705,
       "volumeRatio": 0.1454984308854135,
-      "dailyVolumeRatio": 0.7218856795265695,
+      "dailyVolumeRatio": 2.0771400225808825,
       "isUptrend": false,
       "isBuyOpportunity": true,
       "exhaustionConfidence": 100,
@@ -2047,7 +1944,7 @@
       "recentLowDate": "2026-10-11T22:00:00Z",
       "recoveryProgressToResistancePercent": 97.20908721906787,
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 33.59,
+      "sectorAveragePe": 33.57,
       "isSectorInFavor": false,
       "hchState": "FORMING",
       "doubleTopBottomPattern": "DOUBLE_TOP",
@@ -2134,7 +2031,7 @@
       "indexName": "IBEX35",
       "rsi14": 38.42274052255849,
       "volumeRatio": 0.18808435941587942,
-      "dailyVolumeRatio": 0.9315522886043496,
+      "dailyVolumeRatio": 5.290461545609296,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "exhaustionConfidence": 60,
@@ -2148,7 +2045,7 @@
       "recentLow": 172.60000610351562,
       "recentLowDate": "2026-12-13T23:00:00Z",
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 33.59,
+      "sectorAveragePe": 33.57,
       "isSectorInFavor": false,
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
@@ -2231,7 +2128,7 @@
       "indexName": "IBEX35",
       "rsi14": 41.46194300814539,
       "volumeRatio": 0.4957488749035733,
-      "dailyVolumeRatio": 1.7525269991089472,
+      "dailyVolumeRatio": 10.0333697905913,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "exhaustionConfidence": 100,
@@ -2273,7 +2170,7 @@
         "Patrón de Hombro-Cabeza-Hombro Confirmado (22 feb 2026, 14 jun 2026, 8 nov 2026) -15"
       ],
       "bonusWarnings": [
-        "Ha caído bastante menos que su propio sector (27.9 puntos de diferencia)"
+        "Ha caído bastante menos que su propio sector (28.0 puntos de diferencia)"
       ],
       "factors": [
         {
@@ -2323,7 +2220,7 @@
       "riskBreakdown": [
         "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 50% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Patrón de Hombro-Cabeza-Hombro Confirmado (22 feb 2026, 14 jun 2026, 8 nov 2026) -15; Ha caído bastante menos que su propio sector (27.9 puntos de diferencia) → 52.5 pasa a 37.5",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Patrón de Hombro-Cabeza-Hombro Confirmado (22 feb 2026, 14 jun 2026, 8 nov 2026) -15; Ha caído bastante menos que su propio sector (28.0 puntos de diferencia) → 52.5 pasa a 37.5",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -2335,7 +2232,7 @@
       "indexName": "IBEX35",
       "rsi14": 46.717008484292485,
       "volumeRatio": 0.13224591600060967,
-      "dailyVolumeRatio": 0.5475244760584677,
+      "dailyVolumeRatio": 3.253423591865162,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "exhaustionConfidence": 45,
@@ -2430,13 +2327,13 @@
       "sectorEtf": "XLI",
       "sectorName": "Industrial",
       "indexName": "IBEX35",
-      "rsi14": 58.06794951770298,
+      "rsi14": 58.067948179618256,
       "volumeRatio": 0.11519961638606456,
-      "dailyVolumeRatio": 0.653659151778125,
+      "dailyVolumeRatio": 1.1044756808675416,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 33.59,
+      "sectorAveragePe": 33.57,
       "isSectorInFavor": false,
       "hchState": "CONFIRMED",
       "doubleTopBottomPattern": "NONE",
@@ -2445,7 +2342,7 @@
       "percentFromYearHigh": -3.9520191461721197,
       "nearestSupportPercent": 14.150663641453079,
       "candlestickPattern": "BEARISH_ENGULFING",
-      "macdHistogram": 0.03883289603704451,
+      "macdHistogram": 0.03883289674282006,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -2519,12 +2416,12 @@
       "sectorEtf": "XLF",
       "sectorName": "Banca / Finanzas",
       "indexName": "IBEX35",
-      "rsi14": 47.53037456299459,
+      "rsi14": 47.53037477233936,
       "volumeRatio": 0.21106117291229234,
-      "dailyVolumeRatio": 1.0562656237539523,
+      "dailyVolumeRatio": 3.0842595269843245,
       "isUptrend": true,
-      "trendQuality": 0.6325781020046405,
-      "yearChangePercent": 21.248430230629836,
+      "trendQuality": 0.6325780861413393,
+      "yearChangePercent": 21.248441655125028,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
       "hasNegativeTrailingEarnings": false,
@@ -2535,7 +2432,7 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.6485427206453648,
       "percentFromYearHigh": -15.045615426233988,
-      "macdHistogram": -0.04913816053020041,
+      "macdHistogram": -0.04913815992695643,
       "shortTermBullish": false,
       "declineAccelerating": true,
       "deathCrossDate": "2026-12-14T08:00:00Z",
@@ -2616,7 +2513,7 @@
       "indexName": "IBEX35",
       "rsi14": 52.13689310304749,
       "volumeRatio": 0.14181715595152086,
-      "dailyVolumeRatio": 0.6536828113049279,
+      "dailyVolumeRatio": 1.9789979553887227,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "exhaustionConfidence": 60,
@@ -2711,14 +2608,119 @@
       ]
     },
     {
+      "symbol": "COL.MC",
+      "name": "Inmobiliaria Colonial",
+      "sectorEtf": "XLRE",
+      "sectorName": "Inmobiliario",
+      "indexName": "IBEX35",
+      "rsi14": 47.39729528128633,
+      "volumeRatio": 0.15511729676694805,
+      "dailyVolumeRatio": 6.203762527956631,
+      "isUptrend": false,
+      "isBuyOpportunity": false,
+      "exhaustionConfidence": 65,
+      "exhaustionReasons": [
+        "Caída de 16.4%% desde el máximo reciente (2026-07-05T22:00:00Z)",
+        "En el mínimo del 2026-10-04 el RSI llegó a sobreventa (35) — no es el RSI de ahora, que puede ser distinto",
+        "Ya recuperado un 46% del camino hacia la próxima resistencia (5.32)"
+      ],
+      "declinePercentFromRecentHigh": -16.382607169773266,
+      "nextResistanceTarget": 5.318273434729544,
+      "recentHigh": 5.75,
+      "recentLow": 4.808000087738037,
+      "recentLowDate": "2026-10-04T22:00:00Z",
+      "recoveryProgressToResistancePercent": 46.44569228497304,
+      "hasNegativeTrailingEarnings": false,
+      "sectorAveragePe": 36.36,
+      "isSectorInFavor": true,
+      "hchState": "FORMING",
+      "doubleTopBottomPattern": "NONE",
+      "tripleTopBottomPattern": "NONE",
+      "stockVolatilityRatio": 0.12781562257343315,
+      "percentFromYearHigh": -12.260868238366168,
+      "nearestSupportPercent": 4.598614648664118,
+      "nearestResistancePercent": 5.416716636332453,
+      "macdHistogram": -0.006195024375853328,
+      "shortTermBullish": false,
+      "declineAccelerating": false,
+      "deathCrossDate": "2026-12-08T08:00:00Z",
+      "momentumPriceDivergence": "NONE",
+      "shortTermFlagPattern": "NONE",
+      "longTermFlagPattern": "NONE",
+      "consolidatedBearishMonthsCount": 4,
+      "combinedScore": 30.5,
+      "rewardScore": 30.0,
+      "riskScore": 25.0,
+      "ratingOutOf10": 3,
+      "summary": "Macrotendencia: sector líder, en rotación favorable. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (47). Riesgo (volatilidad): volatilidad propia 0.13x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 16% de su media, MACD bajista.",
+      "penaltyWarnings": [
+        "SMA20 cruza por debajo de la SMA50 (8 dic 2026) -15",
+        "Patrón de Hombro-Cabeza-Hombro en Formación -7"
+      ],
+      "bonusWarnings": [
+        "Ha caído bastante menos que su propio sector (19.4 puntos de diferencia)"
+      ],
+      "factors": [
+        {
+          "label": "Macrotendencia",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Tendencia (corto plazo, 3 meses)",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "RSI",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Valoración PER",
+          "grade": "UNKNOWN",
+          "valueText": "—"
+        },
+        {
+          "label": "Riesgo (volatilidad)",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Giro",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Volumen / MACD",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        }
+      ],
+      "rewardBreakdown": [
+        "Macrotendencia (peso 15%): sector líder, en rotación favorable → valor 1.0 × 15% = +15.00 pts",
+        "RSI (peso 15%): RSI en zona neutra (47) → valor 1.0 × 15% = +15.00 pts",
+        "Valoración PER (peso 15%): sin dato, no puntúa",
+        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.13x lo habitual → valor 0.0 × 15% = +0.00 pts",
+        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
+        "PUNTUACIÓN TOTAL (0-100) = (0.05 + 1) × 50 = 52.5"
+      ],
+      "riskBreakdown": [
+        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
+        "Volumen / MACD (peso 10%): volumen 16% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): SMA20 cruza por debajo de la SMA50 (8 dic 2026) -15; Patrón de Hombro-Cabeza-Hombro en Formación -7; Ha caído bastante menos que su propio sector (19.4 puntos de diferencia) → 52.5 pasa a 30.5",
+        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
+      ]
+    },
+    {
       "symbol": "MTS.MC",
       "name": "ArcelorMittal",
       "sectorEtf": "XLB",
       "sectorName": "Materiales",
       "indexName": "IBEX35",
-      "rsi14": 51.0122745689985,
+      "rsi14": 51.01227419595485,
       "volumeRatio": 0.2153839196770646,
-      "dailyVolumeRatio": 1.2273420745810073,
+      "dailyVolumeRatio": 1.3842926682683543,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "exhaustionConfidence": 45,
@@ -2731,14 +2733,14 @@
       "recentLow": 49.970001220703125,
       "recentLowDate": "2026-11-22T23:00:00Z",
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 17.34,
+      "sectorAveragePe": 17.35,
       "isSectorInFavor": false,
       "hchState": "FORMING",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.8432477991306002,
+      "stockVolatilityRatio": 0.8432477723254344,
       "percentFromYearHigh": -17.707178186201144,
-      "macdHistogram": -0.45796323793642,
+      "macdHistogram": -0.45796322015406726,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -2816,7 +2818,7 @@
       "indexName": "IBEX35",
       "rsi14": 37.71131935906598,
       "volumeRatio": 0.1355235090775899,
-      "dailyVolumeRatio": 0.6980292728314572,
+      "dailyVolumeRatio": 1.535811629020657,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "exhaustionConfidence": 60,
@@ -2830,14 +2832,14 @@
       "recentLow": 79.55000305175781,
       "recentLowDate": "2026-11-22T23:00:00Z",
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 33.59,
+      "sectorAveragePe": 33.57,
       "isSectorInFavor": false,
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.22276151842324304,
       "percentFromYearHigh": -38.1198627912718,
-      "macdHistogram": -0.0161253603659679,
+      "macdHistogram": -0.01612535570179041,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -2915,7 +2917,7 @@
       "indexName": "IBEX35",
       "rsi14": 38.34954620769238,
       "volumeRatio": 0.26414974712896644,
-      "dailyVolumeRatio": 0.8608428929052846,
+      "dailyVolumeRatio": 1.5188417284224196,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "exhaustionConfidence": 60,
@@ -3013,9 +3015,9 @@
       "sectorEtf": "XLF",
       "sectorName": "Banca / Finanzas",
       "indexName": "IBEX35",
-      "rsi14": 41.37858820865597,
+      "rsi14": 41.37858859417063,
       "volumeRatio": 0.1574077337163064,
-      "dailyVolumeRatio": 0.6368455892022357,
+      "dailyVolumeRatio": 2.0532245497589603,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "exhaustionConfidence": 85,
@@ -3040,7 +3042,7 @@
       "stockVolatilityRatio": 0.6228499666102213,
       "percentFromYearHigh": -19.573538713007835,
       "nearestResistancePercent": 23.947340738881895,
-      "macdHistogram": -0.19925916989308232,
+      "macdHistogram": -0.1992591679228075,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "deathCrossDate": "2026-12-09T08:00:00Z",
@@ -3112,115 +3114,14 @@
       ]
     },
     {
-      "symbol": "GRF.MC",
-      "name": "Grifols",
-      "sectorEtf": "XLV",
-      "sectorName": "Salud",
-      "indexName": "IBEX35",
-      "rsi14": 47.366385545969464,
-      "volumeRatio": 0.18381946693285867,
-      "dailyVolumeRatio": 0.6079020034805115,
-      "isUptrend": false,
-      "isBuyOpportunity": false,
-      "exhaustionConfidence": 45,
-      "exhaustionReasons": [
-        "Caída de 21.5%% desde el máximo reciente (2026-11-29T23:00:00Z)",
-        "Mínimos ascendentes tras el suelo del 2026-12-13T23:00:00Z (la presión vendedora se agota)"
-      ],
-      "declinePercentFromRecentHigh": -21.481477648165136,
-      "recentHigh": 11.609999656677246,
-      "recentLow": 9.116000175476074,
-      "recentLowDate": "2026-12-13T23:00:00Z",
-      "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 32.73,
-      "isSectorInFavor": false,
-      "hchState": "FORMING",
-      "doubleTopBottomPattern": "NONE",
-      "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.3180034898710415,
-      "percentFromYearHigh": -16.52023535138546,
-      "nearestSupportPercent": 11.219399531923907,
-      "macdHistogram": -0.10629016500457633,
-      "shortTermBullish": false,
-      "declineAccelerating": false,
-      "deathCrossDate": "2026-12-14T08:00:00Z",
-      "momentumPriceDivergence": "NONE",
-      "shortTermFlagPattern": "NONE",
-      "longTermFlagPattern": "NONE",
-      "consolidatedBearishMonthsCount": 4,
-      "combinedScore": 15.5,
-      "rewardScore": 15.0,
-      "riskScore": 40.0,
-      "ratingOutOf10": 2,
-      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (47). Riesgo (volatilidad): volatilidad propia 0.32x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 18% de su media, MACD bajista.",
-      "penaltyWarnings": [
-        "SMA20 cruza por debajo de la SMA50 (14 dic 2026) -15",
-        "Patrón de Hombro-Cabeza-Hombro en Formación -7"
-      ],
-      "bonusWarnings": [
-        "Ha caído bastante menos que su propio sector (28.3 puntos de diferencia)"
-      ],
-      "factors": [
-        {
-          "label": "Macrotendencia",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "Tendencia (corto plazo, 3 meses)",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "RSI",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Valoración PER",
-          "grade": "UNKNOWN",
-          "valueText": "—"
-        },
-        {
-          "label": "Riesgo (volatilidad)",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Giro",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Volumen / MACD",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        }
-      ],
-      "rewardBreakdown": [
-        "RSI (peso 15%): RSI en zona neutra (47) → valor 1.0 × 15% = +15.00 pts",
-        "Valoración PER (peso 15%): sin dato, no puntúa",
-        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.32x lo habitual → valor 0.0 × 15% = +0.00 pts",
-        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
-        "PUNTUACIÓN TOTAL (0-100) = (-0.25 + 1) × 50 = 37.5"
-      ],
-      "riskBreakdown": [
-        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
-        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
-        "Volumen / MACD (peso 10%): volumen 18% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): SMA20 cruza por debajo de la SMA50 (14 dic 2026) -15; Patrón de Hombro-Cabeza-Hombro en Formación -7; Ha caído bastante menos que su propio sector (28.3 puntos de diferencia) → 37.5 pasa a 15.5",
-        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
-      ]
-    },
-    {
       "symbol": "FDR.MC",
       "name": "Fluidra",
       "sectorEtf": "XLI",
       "sectorName": "Industrial",
       "indexName": "IBEX35",
-      "rsi14": 49.66275602530196,
+      "rsi14": 49.66275640761391,
       "volumeRatio": 0.18657205023526277,
-      "dailyVolumeRatio": 0.6274828941861879,
+      "dailyVolumeRatio": 0.6184145358328657,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "exhaustionConfidence": 100,
@@ -3238,17 +3139,17 @@
       "recentLowDate": "2026-10-04T22:00:00Z",
       "recoveryProgressToResistancePercent": 56.97497132595794,
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 33.59,
+      "sectorAveragePe": 33.57,
       "isSectorInFavor": false,
       "hchState": "FORMING",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.07806788759108317,
-      "percentFromYearHigh": -26.74453860324444,
+      "percentFromYearHigh": -26.74453290281849,
       "nearestSupportPercent": 5.2650342627270525,
       "nearestResistancePercent": 7.891125764448638,
       "candlestickPattern": "SHOOTING_STAR",
-      "macdHistogram": 0.14634356636189644,
+      "macdHistogram": 0.14634355146982164,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -3321,6 +3222,108 @@
       ]
     },
     {
+      "symbol": "GRF.MC",
+      "name": "Grifols",
+      "sectorEtf": "XLV",
+      "sectorName": "Salud",
+      "indexName": "IBEX35",
+      "rsi14": 47.366385545969464,
+      "volumeRatio": 0.18381946693285867,
+      "dailyVolumeRatio": 0.9763065640902007,
+      "isUptrend": false,
+      "isBuyOpportunity": false,
+      "exhaustionConfidence": 45,
+      "exhaustionReasons": [
+        "Caída de 21.5%% desde el máximo reciente (2026-11-29T23:00:00Z)",
+        "Mínimos ascendentes tras el suelo del 2026-12-13T23:00:00Z (la presión vendedora se agota)"
+      ],
+      "declinePercentFromRecentHigh": -21.481477648165136,
+      "recentHigh": 11.609999656677246,
+      "recentLow": 9.116000175476074,
+      "recentLowDate": "2026-12-13T23:00:00Z",
+      "hasNegativeTrailingEarnings": false,
+      "sectorAveragePe": 32.73,
+      "isSectorInFavor": false,
+      "hchState": "FORMING",
+      "doubleTopBottomPattern": "NONE",
+      "tripleTopBottomPattern": "NONE",
+      "stockVolatilityRatio": 0.3180034898710415,
+      "percentFromYearHigh": -16.52023535138546,
+      "nearestSupportPercent": 11.219399531923907,
+      "macdHistogram": -0.10629016500457633,
+      "shortTermBullish": false,
+      "declineAccelerating": false,
+      "deathCrossDate": "2026-12-14T08:00:00Z",
+      "momentumPriceDivergence": "NONE",
+      "shortTermFlagPattern": "BEARISH",
+      "longTermFlagPattern": "NONE",
+      "consolidatedBearishMonthsCount": 4,
+      "combinedScore": 10.5,
+      "rewardScore": 15.0,
+      "riskScore": 40.0,
+      "ratingOutOf10": 1,
+      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (47). Riesgo (volatilidad): volatilidad propia 0.32x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 18% de su media, MACD bajista.",
+      "penaltyWarnings": [
+        "SMA20 cruza por debajo de la SMA50 (14 dic 2026) -15",
+        "Patrón de Hombro-Cabeza-Hombro en Formación -7",
+        "Patrón de Bandera Bajista a Corto Plazo -5"
+      ],
+      "bonusWarnings": [
+        "Ha caído bastante menos que su propio sector (28.3 puntos de diferencia)"
+      ],
+      "factors": [
+        {
+          "label": "Macrotendencia",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "Tendencia (corto plazo, 3 meses)",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "RSI",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Valoración PER",
+          "grade": "UNKNOWN",
+          "valueText": "—"
+        },
+        {
+          "label": "Riesgo (volatilidad)",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Giro",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Volumen / MACD",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        }
+      ],
+      "rewardBreakdown": [
+        "RSI (peso 15%): RSI en zona neutra (47) → valor 1.0 × 15% = +15.00 pts",
+        "Valoración PER (peso 15%): sin dato, no puntúa",
+        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.32x lo habitual → valor 0.0 × 15% = +0.00 pts",
+        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
+        "PUNTUACIÓN TOTAL (0-100) = (-0.25 + 1) × 50 = 37.5"
+      ],
+      "riskBreakdown": [
+        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
+        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
+        "Volumen / MACD (peso 10%): volumen 18% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): SMA20 cruza por debajo de la SMA50 (14 dic 2026) -15; Patrón de Hombro-Cabeza-Hombro en Formación -7; Patrón de Bandera Bajista a Corto Plazo -5; Ha caído bastante menos que su propio sector (28.3 puntos de diferencia) → 37.5 pasa a 10.5",
+        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
+      ]
+    },
+    {
       "symbol": "SLR.MC",
       "name": "Solaria",
       "sectorEtf": "XLU",
@@ -3328,7 +3331,7 @@
       "indexName": "IBEX35",
       "rsi14": 39.38311319086033,
       "volumeRatio": 0.08072147785781647,
-      "dailyVolumeRatio": 0.5349214167789339,
+      "dailyVolumeRatio": 0.8348604225973638,
       "isUptrend": false,
       "isBuyOpportunity": false,
       "exhaustionConfidence": 60,
@@ -3430,7 +3433,7 @@
       "indexName": "IBEX35",
       "rsi14": 37.737399931564255,
       "volumeRatio": 0.1564067666888744,
-      "dailyVolumeRatio": 0.5790103689160053,
+      "dailyVolumeRatio": 1.2539570010479015,
       "isUptrend": false,
       "isBuyOpportunity": true,
       "exhaustionConfidence": 85,
@@ -3447,7 +3450,7 @@
       "recentLowDate": "2026-12-13T23:00:00Z",
       "recoveryProgressToResistancePercent": 15.6614139353704,
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 36.35,
+      "sectorAveragePe": 36.36,
       "isSectorInFavor": true,
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
@@ -3533,7 +3536,7 @@
       "indexName": "IBEX35",
       "rsi14": 54.02241110981038,
       "volumeRatio": 0.1574618507559096,
-      "dailyVolumeRatio": 0.6043017476615552,
+      "dailyVolumeRatio": 2.229523291540647,
       "isUptrend": true,
       "trendQuality": 0.817824900131815,
       "yearChangePercent": 79.6837580935259,
@@ -3552,7 +3555,7 @@
       "recentLowDate": "2026-12-13T23:00:00Z",
       "recoveryProgressToResistancePercent": 42.06083862123182,
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 10.97,
+      "sectorAveragePe": 10.96,
       "isSectorInFavor": false,
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
@@ -3638,7 +3641,7 @@
       "indexName": "IBEX35",
       "rsi14": 56.93203562611233,
       "volumeRatio": 0.6273588928329685,
-      "dailyVolumeRatio": 1.9134822425909954,
+      "dailyVolumeRatio": 1.8940963154683828,
       "isUptrend": true,
       "trendQuality": 0.7711015504744958,
       "yearChangePercent": 35.57240993373296,
@@ -3666,7 +3669,7 @@
       "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): alcista en los últimos 3 meses, coincide con la tendencia alcista de largo plazo (52 semanas) — puntúa solo ahí, para no contar dos veces. RSI: RSI en zona neutra (57). Riesgo (volatilidad): volatilidad propia 1.51x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 63% de su media, MACD alcista.",
       "penaltyWarnings": [],
       "bonusWarnings": [
-        "Supera claramente al S&P 500 en el último año (+28.9 puntos) +10",
+        "Supera claramente al S&P 500 en el último año (+28.8 puntos) +10",
         "Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10"
       ],
       "factors": [
@@ -3717,7 +3720,7 @@
       "riskBreakdown": [
         "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 63% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+28.9 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10 → 45.0 pasa a 65.0",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+28.8 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10 → 45.0 pasa a 65.0",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -3729,7 +3732,7 @@
       "indexName": "IBEX35",
       "rsi14": 66.92161276961133,
       "volumeRatio": 0.29195490728983187,
-      "dailyVolumeRatio": 1.146947530064026,
+      "dailyVolumeRatio": 3.0950216292393606,
       "isUptrend": true,
       "trendQuality": 0.7986664770068589,
       "yearChangePercent": 29.784682079416747,
@@ -3818,12 +3821,12 @@
       "sectorEtf": "XLU",
       "sectorName": "Utilities",
       "indexName": "IBEX35",
-      "rsi14": 64.30509042983853,
+      "rsi14": 64.30508944904628,
       "volumeRatio": 0.13477640550765782,
-      "dailyVolumeRatio": 0.5997801413565245,
+      "dailyVolumeRatio": 3.6130565905385836,
       "isUptrend": true,
-      "trendQuality": 0.9264486478353995,
-      "yearChangePercent": 31.370649234482766,
+      "trendQuality": 0.9264486621918085,
+      "yearChangePercent": 31.370659677851066,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
       "hasNegativeTrailingEarnings": false,
@@ -3832,9 +3835,9 @@
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.29386086179393955,
+      "stockVolatilityRatio": 0.29386078366320273,
       "percentFromYearHigh": -2.716052551455437,
-      "macdHistogram": 0.05897249939215876,
+      "macdHistogram": 0.05897252494137062,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -3848,7 +3851,7 @@
       "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): alcista en los últimos 3 meses, coincide con la tendencia alcista de largo plazo (52 semanas) — puntúa solo ahí, para no contar dos veces. RSI: RSI en zona neutra (64). Riesgo (volatilidad): volatilidad propia 0.29x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 13% de su media, MACD alcista.",
       "penaltyWarnings": [],
       "bonusWarnings": [
-        "Supera claramente al S&P 500 en el último año (+24.7 puntos) +10",
+        "Supera claramente al S&P 500 en el último año (+24.6 puntos) +10",
         "Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10"
       ],
       "factors": [
@@ -3899,7 +3902,7 @@
       "riskBreakdown": [
         "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 13% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+24.7 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10 → 45.0 pasa a 65.0",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+24.6 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10 → 45.0 pasa a 65.0",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -3911,7 +3914,7 @@
       "indexName": "IBEX35",
       "rsi14": 64.65624974200813,
       "volumeRatio": 0.192778045119012,
-      "dailyVolumeRatio": 0.8948041884159654,
+      "dailyVolumeRatio": 1.4040701539649667,
       "isUptrend": true,
       "trendQuality": 0.6872054457986547,
       "yearChangePercent": 36.94480074727613,
@@ -4002,14 +4005,14 @@
       "indexName": "IBEX35",
       "rsi14": 52.60438458837664,
       "volumeRatio": 1.1801443951156365,
-      "dailyVolumeRatio": 3.7866660231942184,
+      "dailyVolumeRatio": 1.673362201698758,
       "isUptrend": true,
       "trendQuality": 0.8679905141189233,
       "yearChangePercent": 27.293273464572387,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 33.59,
+      "sectorAveragePe": 33.57,
       "isSectorInFavor": false,
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
@@ -4095,7 +4098,7 @@
       "indexName": "IBEX35",
       "rsi14": 59.066989717454454,
       "volumeRatio": 0.17626470308323683,
-      "dailyVolumeRatio": 0.6661230516045036,
+      "dailyVolumeRatio": 4.404318527245031,
       "isUptrend": false,
       "isBuyOpportunity": true,
       "exhaustionConfidence": 85,
@@ -4197,9 +4200,9 @@
       "sectorEtf": "XLU",
       "sectorName": "Utilities",
       "indexName": "IBEX35",
-      "rsi14": 67.94688214999613,
+      "rsi14": 67.94688263006248,
       "volumeRatio": 0.12410492208822382,
-      "dailyVolumeRatio": 0.4406798413188791,
+      "dailyVolumeRatio": 1.6106762158509478,
       "isUptrend": true,
       "trendQuality": 0.5515955248962987,
       "yearChangePercent": 15.783897712305645,
@@ -4215,7 +4218,7 @@
       "percentFromYearHigh": -1.0495644850119652,
       "nearestSupportPercent": 19.390054822029793,
       "candlestickPattern": "HAMMER",
-      "macdHistogram": 0.13809274553914563,
+      "macdHistogram": 0.13809273883657835,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -4294,7 +4297,7 @@
       "indexName": "IBEX35",
       "rsi14": 59.90025606357079,
       "volumeRatio": 0.1419582934616874,
-      "dailyVolumeRatio": 0.5440195422288029,
+      "dailyVolumeRatio": 2.622494763291126,
       "isUptrend": true,
       "trendQuality": 0.915461191385589,
       "yearChangePercent": 45.47730316881701,
@@ -4309,7 +4312,7 @@
       "stockVolatilityRatio": 0.30793331706050237,
       "percentFromYearHigh": -4.770166552234017,
       "nearestSupportPercent": 7.0127462312491815,
-      "macdHistogram": -0.29622483809197675,
+      "macdHistogram": -0.2962248370010607,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -4323,7 +4326,7 @@
       "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (60). Riesgo (volatilidad): volatilidad propia 0.31x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 14% de su media, MACD bajista.",
       "penaltyWarnings": [],
       "bonusWarnings": [
-        "Supera claramente al S&P 500 en el último año (+38.8 puntos) +10",
+        "Supera claramente al S&P 500 en el último año (+38.7 puntos) +10",
         "Tendencia alcista clara confirmada (largo plazo, 52 semanas) +10"
       ],
       "factors": [
@@ -4374,7 +4377,7 @@
         "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
         "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 14% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+38.8 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) +10 → 37.5 pasa a 57.5",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+38.7 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) +10 → 37.5 pasa a 57.5",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     }
