@@ -1,5 +1,5 @@
 {
-  "generatedAtEpochMillis": 1798512123069,
+  "generatedAtEpochMillis": 1798521825039,
   "indexName": "NASDAQ100",
   "totalSymbols": 102,
   "symbolsWithData": 101,
@@ -10,7 +10,7 @@
       "sectorEtf": "XLC",
       "sectorName": "Comunicación / Medios",
       "indexName": "NASDAQ100",
-      "rsi14": 58.77212697534019,
+      "rsi14": 58.772126534608134,
       "volumeRatio": 0.4225961025571402,
       "dailyVolumeRatio": 0.3649307085013384,
       "isUptrend": false,
@@ -34,7 +34,7 @@
       "stockVolatilityRatio": 0.33861260202132754,
       "percentFromYearHigh": -6.431312728868331,
       "nearestSupportPercent": 28.49859631722134,
-      "macdHistogram": 9.244028705402293,
+      "macdHistogram": 9.244028879094195,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "goldenCrossDate": "2026-12-21T14:30:00Z",
@@ -113,7 +113,7 @@
       "sectorEtf": "SMH",
       "sectorName": "Semiconductores",
       "indexName": "NASDAQ100",
-      "rsi14": 44.65109485079157,
+      "rsi14": 44.651094925229984,
       "volumeRatio": 0.6161085693285255,
       "dailyVolumeRatio": 0.3968682505399568,
       "isUptrend": false,
@@ -142,7 +142,7 @@
       "percentFromYearHigh": -29.709819490145556,
       "nearestSupportPercent": 11.660194582739729,
       "nearestResistancePercent": 34.25777002231274,
-      "macdHistogram": -27.819612656633552,
+      "macdHistogram": -27.819612672458128,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -208,110 +208,6 @@
         "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 62% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
         "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Ha caído bastante menos que su propio sector (63.9 puntos de diferencia); Patrón de Bandera Alcista a Largo Plazo +10 → 60.0 pasa a 70.0",
-        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
-      ]
-    },
-    {
-      "symbol": "CRWD",
-      "name": "CrowdStrike",
-      "sectorEtf": "XLK",
-      "sectorName": "Tecnología",
-      "indexName": "NASDAQ100",
-      "rsi14": 57.99740216143455,
-      "volumeRatio": 0.4966626147458741,
-      "dailyVolumeRatio": 0.2891390827382084,
-      "isUptrend": true,
-      "trendQuality": 0.8761910195285452,
-      "yearChangePercent": 120.37781334844007,
-      "aboveTrendSma": true,
-      "isBuyOpportunity": false,
-      "exhaustionConfidence": 60,
-      "exhaustionReasons": [
-        "Caída de 32.2%% desde el máximo reciente (2026-10-05T04:00:00Z)",
-        "Mínimos ascendentes tras el suelo del 2026-11-23T05:00:00Z (la presión vendedora se agota)",
-        "Volumen en aumento durante la recuperación (posible acumulación)"
-      ],
-      "declinePercentFromRecentHigh": -32.15791366478068,
-      "recentHigh": 286.989990234375,
-      "recentLow": 194.6999969482422,
-      "recentLowDate": "2026-11-23T05:00:00Z",
-      "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 25.44,
-      "isSectorInFavor": false,
-      "hchState": "NONE",
-      "doubleTopBottomPattern": "NONE",
-      "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.45722162586694703,
-      "percentFromYearHigh": -9.655386040624036,
-      "macdHistogram": -1.510336974541211,
-      "shortTermBullish": false,
-      "declineAccelerating": false,
-      "goldenCrossDate": "2026-12-22T14:30:00Z",
-      "momentumPriceDivergence": "NONE",
-      "shortTermFlagPattern": "NONE",
-      "longTermFlagPattern": "NONE",
-      "consolidatedBearishMonthsCount": 3,
-      "combinedScore": 67.5,
-      "rewardScore": 15.0,
-      "riskScore": 40.0,
-      "ratingOutOf10": 7,
-      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (58). Riesgo (volatilidad): volatilidad propia 0.46x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 50% de su media, MACD bajista.",
-      "penaltyWarnings": [],
-      "bonusWarnings": [
-        "Supera claramente al S&P 500 en el último año (+111.1 puntos) +10",
-        "Ha caído bastante menos que su propio sector (49.7 puntos de diferencia)",
-        "Cruz dorada (22 dic 2026): SMA20 cruza por encima de la SMA50 +10",
-        "Tendencia alcista clara confirmada (largo plazo, 52 semanas) +10"
-      ],
-      "factors": [
-        {
-          "label": "Macrotendencia",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "Tendencia (corto plazo, 3 meses)",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "RSI",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Valoración PER",
-          "grade": "UNKNOWN",
-          "valueText": "—"
-        },
-        {
-          "label": "Riesgo (volatilidad)",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Giro",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Volumen / MACD",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        }
-      ],
-      "rewardBreakdown": [
-        "RSI (peso 15%): RSI en zona neutra (58) → valor 1.0 × 15% = +15.00 pts",
-        "Valoración PER (peso 15%): sin dato, no puntúa",
-        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.46x lo habitual → valor 0.0 × 15% = +0.00 pts",
-        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
-        "PUNTUACIÓN TOTAL (0-100) = (-0.25 + 1) × 50 = 37.5"
-      ],
-      "riskBreakdown": [
-        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
-        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
-        "Volumen / MACD (peso 10%): volumen 50% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+111.1 puntos) +10; Ha caído bastante menos que su propio sector (49.7 puntos de diferencia); Cruz dorada (22 dic 2026): SMA20 cruza por encima de la SMA50 +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) +10 → 37.5 pasa a 67.5",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -415,11 +311,11 @@
       "sectorEtf": "XLI",
       "sectorName": "Industrial",
       "indexName": "NASDAQ100",
-      "rsi14": 53.37395407553114,
+      "rsi14": 53.3739545096584,
       "volumeRatio": 0.5058089186705962,
       "dailyVolumeRatio": 0.32034320941012684,
       "isUptrend": true,
-      "trendQuality": 0.7389937703394585,
+      "trendQuality": 0.738993844703882,
       "yearChangePercent": 43.21567984114262,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
@@ -441,10 +337,10 @@
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.3897718639037907,
+      "stockVolatilityRatio": 0.38977189977326415,
       "percentFromYearHigh": -6.5466171235466,
       "nearestResistancePercent": 6.63313318126365,
-      "macdHistogram": -0.3172646051346173,
+      "macdHistogram": -0.3172645734703532,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "deathCrossDate": "2026-12-17T14:30:00Z",
@@ -524,7 +420,7 @@
       "sectorEtf": "SMH",
       "sectorName": "Semiconductores",
       "indexName": "NASDAQ100",
-      "rsi14": 36.60251334511802,
+      "rsi14": 36.60251373715143,
       "volumeRatio": 0.8220638942030022,
       "dailyVolumeRatio": 0.42373246379218676,
       "isUptrend": false,
@@ -537,11 +433,11 @@
         "Ya recuperado un 20% del camino hacia la próxima resistencia (234.87)"
       ],
       "declinePercentFromRecentHigh": -51.33377068604973,
-      "nextResistanceTarget": 234.87368386426866,
+      "nextResistanceTarget": 234.87367585496244,
       "recentHigh": 242.98163565777512,
       "recentLow": 118.25,
       "recentLowDate": "2026-12-14T05:00:00Z",
-      "recoveryProgressToResistancePercent": 20.23603210046277,
+      "recoveryProgressToResistancePercent": 20.236033490202686,
       "stockPe": 15.24,
       "hasNegativeTrailingEarnings": false,
       "sectorAveragePe": 25.44,
@@ -551,8 +447,8 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.6034540923741792,
       "percentFromYearHigh": -41.62109999814852,
-      "nearestResistancePercent": 65.5789028961117,
-      "macdHistogram": -6.621799993249672,
+      "nearestResistancePercent": 65.57889724979104,
+      "macdHistogram": -6.621800018796716,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -626,11 +522,11 @@
       "sectorEtf": "XLK",
       "sectorName": "Tecnología",
       "indexName": "NASDAQ100",
-      "rsi14": 66.16156548589046,
+      "rsi14": 66.16156549537415,
       "volumeRatio": 1.0878705099356294,
       "dailyVolumeRatio": 0.2924994666827096,
       "isUptrend": true,
-      "trendQuality": 0.5061502355014371,
+      "trendQuality": 0.5061502467537938,
       "yearChangePercent": 81.28152051303672,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
@@ -643,7 +539,7 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.8964617336634657,
       "percentFromYearHigh": -1.3211944885668994,
-      "macdHistogram": 2.848869046534044,
+      "macdHistogram": 2.8488689714446953,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "goldenCrossDate": "2026-12-16T14:30:00Z",
@@ -722,12 +618,12 @@
       "sectorEtf": "XLI",
       "sectorName": "Industrial",
       "indexName": "NASDAQ100",
-      "rsi14": 67.081763114431,
+      "rsi14": 67.08176399041383,
       "volumeRatio": 0.6426026176144117,
       "dailyVolumeRatio": 0.3434320397436201,
       "isUptrend": true,
-      "trendQuality": 0.6959982988097001,
-      "yearChangePercent": 23.440955527817916,
+      "trendQuality": 0.6959983275092747,
+      "yearChangePercent": 23.440970093732542,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
       "hasNegativeTrailingEarnings": false,
@@ -738,7 +634,7 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.28379691261151435,
       "percentFromYearHigh": -2.4356705552749887,
-      "macdHistogram": 0.9957571593048193,
+      "macdHistogram": 0.9957570114123797,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -808,12 +704,105 @@
       ]
     },
     {
+      "symbol": "CCEP",
+      "name": "Coca-Cola Europacific Partners",
+      "sectorEtf": "XLP",
+      "sectorName": "Consumo básico",
+      "indexName": "NASDAQ100",
+      "rsi14": 62.80317670615672,
+      "volumeRatio": 0.5992997761579522,
+      "dailyVolumeRatio": 0.25714700171840477,
+      "isUptrend": true,
+      "trendQuality": 0.7044597902131613,
+      "yearChangePercent": 34.64004017970923,
+      "aboveTrendSma": true,
+      "isBuyOpportunity": false,
+      "hasNegativeTrailingEarnings": false,
+      "sectorAveragePe": 25.88,
+      "isSectorInFavor": false,
+      "hchState": "NONE",
+      "doubleTopBottomPattern": "NONE",
+      "tripleTopBottomPattern": "NONE",
+      "stockVolatilityRatio": 0.23820670305340405,
+      "percentFromYearHigh": -5.218662285914761,
+      "nearestSupportPercent": 24.70960421050338,
+      "candlestickPattern": "SHOOTING_STAR",
+      "macdHistogram": 0.19883621060540335,
+      "shortTermBullish": true,
+      "declineAccelerating": false,
+      "momentumPriceDivergence": "NONE",
+      "shortTermFlagPattern": "NONE",
+      "longTermFlagPattern": "NONE",
+      "consolidatedBearishMonthsCount": 2,
+      "combinedScore": 65.0,
+      "rewardScore": 15.0,
+      "riskScore": 25.0,
+      "ratingOutOf10": 7,
+      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): alcista en los últimos 3 meses, coincide con la tendencia alcista de largo plazo (52 semanas) — puntúa solo ahí, para no contar dos veces. RSI: RSI en zona neutra (63). Riesgo (volatilidad): volatilidad propia 0.24x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 60% de su media, MACD alcista.",
+      "penaltyWarnings": [],
+      "bonusWarnings": [
+        "Supera claramente al S&P 500 en el último año (+25.3 puntos) +10",
+        "Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10"
+      ],
+      "factors": [
+        {
+          "label": "Macrotendencia",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "Tendencia (corto plazo, 3 meses)",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "RSI",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Valoración PER",
+          "grade": "UNKNOWN",
+          "valueText": "—"
+        },
+        {
+          "label": "Riesgo (volatilidad)",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Giro",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Volumen / MACD",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        }
+      ],
+      "rewardBreakdown": [
+        "Tendencia (corto plazo, 3 meses) (peso 15%): alcista en los últimos 3 meses, coincide con la tendencia alcista de largo plazo (52 semanas) — puntúa solo ahí, para no contar dos veces → valor 0.0 × 15% = +0.00 pts",
+        "RSI (peso 15%): RSI en zona neutra (63) → valor 1.0 × 15% = +15.00 pts",
+        "Valoración PER (peso 15%): sin dato, no puntúa",
+        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.24x lo habitual → valor 0.0 × 15% = +0.00 pts",
+        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
+        "PUNTUACIÓN TOTAL (0-100) = (-0.10 + 1) × 50 = 45.0"
+      ],
+      "riskBreakdown": [
+        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
+        "Volumen / MACD (peso 10%): volumen 60% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+25.3 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10 → 45.0 pasa a 65.0",
+        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
+      ]
+    },
+    {
       "symbol": "CMCSA",
       "name": "Comcast",
       "sectorEtf": "XLC",
       "sectorName": "Comunicación / Medios",
       "indexName": "NASDAQ100",
-      "rsi14": 61.62497916861372,
+      "rsi14": 61.62497938557754,
       "volumeRatio": 0.5610396835670642,
       "dailyVolumeRatio": 0.30747011182996065,
       "isUptrend": false,
@@ -827,7 +816,7 @@
       "stockVolatilityRatio": 0.2135000646929313,
       "percentFromYearHigh": -12.755994471853521,
       "nearestResistancePercent": 13.91125932354324,
-      "macdHistogram": 0.5471967315783524,
+      "macdHistogram": 0.5471967304123051,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -901,7 +890,7 @@
       "sectorEtf": "XLC",
       "sectorName": "Comunicación / Medios",
       "indexName": "NASDAQ100",
-      "rsi14": 48.68607415000822,
+      "rsi14": 48.68607435691233,
       "volumeRatio": 0.44785335811394766,
       "dailyVolumeRatio": 0.35097431805877255,
       "isUptrend": false,
@@ -924,13 +913,13 @@
       "hchState": "FORMING",
       "doubleTopBottomPattern": "DOUBLE_BOTTOM",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.49673825547723033,
-      "percentFromYearHigh": -20.11061437157183,
-      "nearestSupportPercent": 24.69016548393047,
+      "stockVolatilityRatio": 0.4967382996631516,
+      "percentFromYearHigh": -20.110609334835623,
+      "nearestSupportPercent": 24.690165944146834,
       "nearestResistancePercent": 9.625995033541383,
       "candlestickPattern": "DOJI",
       "marketTrap": "BULL_TRAP",
-      "macdHistogram": -1.0320118931780482,
+      "macdHistogram": -1.0320119613700407,
       "shortTermBullish": false,
       "declineAccelerating": true,
       "momentumPriceDivergence": "NONE",
@@ -1008,7 +997,7 @@
       "sectorEtf": "XLC",
       "sectorName": "Comunicación / Medios",
       "indexName": "NASDAQ100",
-      "rsi14": 43.39829887791779,
+      "rsi14": 43.39829915728781,
       "volumeRatio": 0.602828257415627,
       "dailyVolumeRatio": 0.3719921013702415,
       "isUptrend": false,
@@ -1031,7 +1020,7 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.5054397482628552,
       "percentFromYearHigh": -28.845582234902682,
-      "macdHistogram": -2.0283548057960594,
+      "macdHistogram": -2.0283548239046514,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -1105,7 +1094,7 @@
       "sectorEtf": "XLC",
       "sectorName": "Comunicación / Medios",
       "indexName": "NASDAQ100",
-      "rsi14": 42.67563540224438,
+      "rsi14": 42.67563497198101,
       "volumeRatio": 0.5539811985203549,
       "dailyVolumeRatio": 0.31028142138030407,
       "isUptrend": false,
@@ -1127,10 +1116,10 @@
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.550239805805283,
+      "stockVolatilityRatio": 0.5502400165105308,
       "percentFromYearHigh": -29.20582178925256,
       "candlestickPattern": "DOJI",
-      "macdHistogram": -2.1467987978993968,
+      "macdHistogram": -2.1467988907280215,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -1303,6 +1292,111 @@
       ]
     },
     {
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "sectorEtf": "XLK",
+      "sectorName": "Tecnología",
+      "indexName": "NASDAQ100",
+      "rsi14": 57.99740216143455,
+      "volumeRatio": 0.4966626147458741,
+      "dailyVolumeRatio": 0.2891390827382084,
+      "isUptrend": true,
+      "trendQuality": 0.8761910195285452,
+      "yearChangePercent": 120.37781334844007,
+      "aboveTrendSma": true,
+      "isBuyOpportunity": false,
+      "exhaustionConfidence": 60,
+      "exhaustionReasons": [
+        "Caída de 32.2%% desde el máximo reciente (2026-10-05T04:00:00Z)",
+        "Mínimos ascendentes tras el suelo del 2026-11-23T05:00:00Z (la presión vendedora se agota)",
+        "Volumen en aumento durante la recuperación (posible acumulación)"
+      ],
+      "declinePercentFromRecentHigh": -32.15791366478068,
+      "recentHigh": 286.989990234375,
+      "recentLow": 194.6999969482422,
+      "recentLowDate": "2026-11-23T05:00:00Z",
+      "stockPe": 2784.96,
+      "hasNegativeTrailingEarnings": false,
+      "sectorAveragePe": 25.44,
+      "isSectorInFavor": false,
+      "hchState": "NONE",
+      "doubleTopBottomPattern": "NONE",
+      "tripleTopBottomPattern": "NONE",
+      "stockVolatilityRatio": 0.45722162586694703,
+      "percentFromYearHigh": -9.655386040624036,
+      "macdHistogram": -1.510336974541211,
+      "shortTermBullish": false,
+      "declineAccelerating": false,
+      "goldenCrossDate": "2026-12-22T14:30:00Z",
+      "momentumPriceDivergence": "NONE",
+      "shortTermFlagPattern": "NONE",
+      "longTermFlagPattern": "NONE",
+      "consolidatedBearishMonthsCount": 3,
+      "combinedScore": 60.0,
+      "rewardScore": 15.0,
+      "riskScore": 55.0,
+      "ratingOutOf10": 6,
+      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (58). Valoración PER: PER 2785.0x frente a rango típico del sector 28-40x · deuda sin dato, no incluida. Riesgo (volatilidad): volatilidad propia 0.46x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 50% de su media, MACD bajista.",
+      "penaltyWarnings": [],
+      "bonusWarnings": [
+        "Supera claramente al S&P 500 en el último año (+111.1 puntos) +10",
+        "Ha caído bastante menos que su propio sector (49.7 puntos de diferencia)",
+        "Cruz dorada (22 dic 2026): SMA20 cruza por encima de la SMA50 +10",
+        "Tendencia alcista clara confirmada (largo plazo, 52 semanas) +10"
+      ],
+      "factors": [
+        {
+          "label": "Macrotendencia",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "Tendencia (corto plazo, 3 meses)",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "RSI",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Valoración PER",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "Riesgo (volatilidad)",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Giro",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Volumen / MACD",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        }
+      ],
+      "rewardBreakdown": [
+        "RSI (peso 15%): RSI en zona neutra (58) → valor 1.0 × 15% = +15.00 pts",
+        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.46x lo habitual → valor 0.0 × 15% = +0.00 pts",
+        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
+        "PUNTUACIÓN TOTAL (0-100) = (-0.40 + 1) × 50 = 30.0"
+      ],
+      "riskBreakdown": [
+        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
+        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
+        "Valoración PER (peso 15%): PER 2785.0x frente a rango típico del sector 28-40x · deuda sin dato, no incluida → valor -1.0 × 15% = -15.00 pts",
+        "Volumen / MACD (peso 10%): volumen 50% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+111.1 puntos) +10; Ha caído bastante menos que su propio sector (49.7 puntos de diferencia); Cruz dorada (22 dic 2026): SMA20 cruza por encima de la SMA50 +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) +10 → 30.0 pasa a 60.0",
+        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
+      ]
+    },
+    {
       "symbol": "PANW",
       "name": "Palo Alto Networks",
       "sectorEtf": "XLK",
@@ -1401,11 +1495,11 @@
       "sectorEtf": "XLV",
       "sectorName": "Salud",
       "indexName": "NASDAQ100",
-      "rsi14": 63.47098081529035,
+      "rsi14": 63.47098017577605,
       "volumeRatio": 0.4623519419393835,
       "dailyVolumeRatio": 0.2930973936429899,
       "isUptrend": true,
-      "trendQuality": 0.7488375162946594,
+      "trendQuality": 0.7488375148141182,
       "yearChangePercent": 49.446353544392906,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
@@ -1418,7 +1512,7 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.09142269173369377,
       "percentFromYearHigh": -2.804333867165546,
-      "macdHistogram": 1.2575195453632304,
+      "macdHistogram": 1.2575197688383746,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -1493,7 +1587,7 @@
       "sectorEtf": "XLK",
       "sectorName": "Tecnología",
       "indexName": "NASDAQ100",
-      "rsi14": 48.629030215070614,
+      "rsi14": 48.62903013676327,
       "volumeRatio": 0.5111762075759781,
       "dailyVolumeRatio": 0.4180909748768188,
       "isUptrend": false,
@@ -1513,9 +1607,9 @@
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.8585433496986544,
-      "percentFromYearHigh": -55.14577960382443,
-      "macdHistogram": 0.07322035471573685,
+      "stockVolatilityRatio": 0.8585434929821969,
+      "percentFromYearHigh": -55.145775932010906,
+      "macdHistogram": 0.07322030502236032,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "goldenCrossDate": "2026-12-23T14:30:00Z",
@@ -1592,12 +1686,12 @@
       "sectorEtf": "XLY",
       "sectorName": "Consumo discrecional",
       "indexName": "NASDAQ100",
-      "rsi14": 59.28171559769903,
+      "rsi14": 59.281715022353914,
       "volumeRatio": 0.5385853901607819,
       "dailyVolumeRatio": 0.4120383727639931,
       "isUptrend": true,
-      "trendQuality": 0.5831851931727352,
-      "yearChangePercent": 24.699197601020927,
+      "trendQuality": 0.5831851738457869,
+      "yearChangePercent": 24.699185916175548,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
       "hasNegativeTrailingEarnings": false,
@@ -1606,11 +1700,11 @@
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.6911843128438362,
+      "stockVolatilityRatio": 0.6911840883429838,
       "percentFromYearHigh": -6.746269777913318,
       "nearestSupportPercent": 15.918104819388413,
       "nearestResistancePercent": 6.872022391947744,
-      "macdHistogram": 0.6941887322296569,
+      "macdHistogram": 0.6941884838066503,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -1676,100 +1770,6 @@
         "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 54% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
         "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+15.4 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) +10 → 37.5 pasa a 57.5",
-        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
-      ]
-    },
-    {
-      "symbol": "CCEP",
-      "name": "Coca-Cola Europacific Partners",
-      "sectorEtf": "XLP",
-      "sectorName": "Consumo básico",
-      "indexName": "NASDAQ100",
-      "rsi14": 62.80317467441773,
-      "volumeRatio": 0.5992997761579522,
-      "dailyVolumeRatio": 0.25714700171840477,
-      "isUptrend": true,
-      "trendQuality": 0.7044597022048942,
-      "yearChangePercent": 34.640028318199874,
-      "aboveTrendSma": true,
-      "isBuyOpportunity": false,
-      "stockPe": 22.53,
-      "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 25.88,
-      "isSectorInFavor": false,
-      "hchState": "NONE",
-      "doubleTopBottomPattern": "NONE",
-      "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.23820670305340405,
-      "percentFromYearHigh": -5.218662285914761,
-      "nearestSupportPercent": 24.70960421050338,
-      "candlestickPattern": "SHOOTING_STAR",
-      "macdHistogram": 0.19883628675377896,
-      "shortTermBullish": true,
-      "declineAccelerating": false,
-      "momentumPriceDivergence": "NONE",
-      "shortTermFlagPattern": "NONE",
-      "longTermFlagPattern": "NONE",
-      "consolidatedBearishMonthsCount": 2,
-      "combinedScore": 57.5,
-      "rewardScore": 15.0,
-      "riskScore": 40.0,
-      "ratingOutOf10": 6,
-      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): alcista en los últimos 3 meses, coincide con la tendencia alcista de largo plazo (52 semanas) — puntúa solo ahí, para no contar dos veces. RSI: RSI en zona neutra (63). Valoración PER: PER 22.5x frente a rango típico del sector 18-22x · deuda sin dato, no incluida. Riesgo (volatilidad): volatilidad propia 0.24x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 60% de su media, MACD alcista.",
-      "penaltyWarnings": [],
-      "bonusWarnings": [
-        "Supera claramente al S&P 500 en el último año (+25.3 puntos) +10",
-        "Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10"
-      ],
-      "factors": [
-        {
-          "label": "Macrotendencia",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "Tendencia (corto plazo, 3 meses)",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "RSI",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Valoración PER",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "Riesgo (volatilidad)",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Giro",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Volumen / MACD",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        }
-      ],
-      "rewardBreakdown": [
-        "Tendencia (corto plazo, 3 meses) (peso 15%): alcista en los últimos 3 meses, coincide con la tendencia alcista de largo plazo (52 semanas) — puntúa solo ahí, para no contar dos veces → valor 0.0 × 15% = +0.00 pts",
-        "RSI (peso 15%): RSI en zona neutra (63) → valor 1.0 × 15% = +15.00 pts",
-        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.24x lo habitual → valor 0.0 × 15% = +0.00 pts",
-        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
-        "PUNTUACIÓN TOTAL (0-100) = (-0.25 + 1) × 50 = 37.5"
-      ],
-      "riskBreakdown": [
-        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
-        "Valoración PER (peso 15%): PER 22.5x frente a rango típico del sector 18-22x · deuda sin dato, no incluida → valor -1.0 × 15% = -15.00 pts",
-        "Volumen / MACD (peso 10%): volumen 60% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+25.3 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10 → 37.5 pasa a 57.5",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -1972,12 +1972,110 @@
       ]
     },
     {
+      "symbol": "STX",
+      "name": "Seagate Technology",
+      "sectorEtf": "XLK",
+      "sectorName": "Tecnología",
+      "indexName": "NASDAQ100",
+      "rsi14": 47.35490516334361,
+      "volumeRatio": 0.46912122974086723,
+      "dailyVolumeRatio": 0.383035256479927,
+      "isUptrend": false,
+      "isBuyOpportunity": false,
+      "exhaustionConfidence": 45,
+      "exhaustionReasons": [
+        "Caída de 57.4%% desde el máximo reciente (2026-08-17T04:00:00Z)",
+        "Mínimos ascendentes tras el suelo del 2026-11-23T05:00:00Z (la presión vendedora se agota)"
+      ],
+      "declinePercentFromRecentHigh": -57.35792656386535,
+      "recentHigh": 1011.8703271056625,
+      "recentLow": 431.48248796285253,
+      "recentLowDate": "2026-11-23T05:00:00Z",
+      "stockPe": 31.86,
+      "hasNegativeTrailingEarnings": false,
+      "sectorAveragePe": 25.44,
+      "isSectorInFavor": false,
+      "hchState": "NONE",
+      "doubleTopBottomPattern": "NONE",
+      "tripleTopBottomPattern": "NONE",
+      "stockVolatilityRatio": 0.8803362292622551,
+      "percentFromYearHigh": -46.88088425528357,
+      "macdHistogram": -11.16741207830399,
+      "shortTermBullish": false,
+      "declineAccelerating": false,
+      "momentumPriceDivergence": "NONE",
+      "shortTermFlagPattern": "NONE",
+      "longTermFlagPattern": "BULLISH",
+      "consolidatedBearishMonthsCount": 3,
+      "combinedScore": 55.0,
+      "rewardScore": 30.0,
+      "riskScore": 40.0,
+      "ratingOutOf10": 6,
+      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (47). Valoración PER: PER 31.9x frente a rango típico del sector 28-40x · deuda sin dato, no incluida. Riesgo (volatilidad): volatilidad propia 0.88x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 47% de su media, MACD bajista.",
+      "penaltyWarnings": [],
+      "bonusWarnings": [
+        "Ha caído bastante menos que su propio sector (74.9 puntos de diferencia)",
+        "Patrón de Bandera Alcista a Largo Plazo +10"
+      ],
+      "factors": [
+        {
+          "label": "Macrotendencia",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "Tendencia (corto plazo, 3 meses)",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "RSI",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Valoración PER",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Riesgo (volatilidad)",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Giro",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Volumen / MACD",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        }
+      ],
+      "rewardBreakdown": [
+        "RSI (peso 15%): RSI en zona neutra (47) → valor 1.0 × 15% = +15.00 pts",
+        "Valoración PER (peso 15%): PER 31.9x frente a rango típico del sector 28-40x · deuda sin dato, no incluida → valor 1.0 × 15% = +15.00 pts",
+        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.88x lo habitual → valor 0.0 × 15% = +0.00 pts",
+        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
+        "PUNTUACIÓN TOTAL (0-100) = (-0.10 + 1) × 50 = 45.0"
+      ],
+      "riskBreakdown": [
+        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
+        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
+        "Volumen / MACD (peso 10%): volumen 47% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Ha caído bastante menos que su propio sector (74.9 puntos de diferencia); Patrón de Bandera Alcista a Largo Plazo +10 → 45.0 pasa a 55.0",
+        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
+      ]
+    },
+    {
       "symbol": "SBUX",
       "name": "Starbucks",
       "sectorEtf": "XLY",
       "sectorName": "Consumo discrecional",
       "indexName": "NASDAQ100",
-      "rsi14": 57.92951090155281,
+      "rsi14": 57.92951212330722,
       "volumeRatio": 0.4902713980931888,
       "dailyVolumeRatio": 0.2766330318865377,
       "isUptrend": false,
@@ -2003,7 +2101,7 @@
       "stockVolatilityRatio": 0.11866767720849138,
       "percentFromYearHigh": -3.772746390752782,
       "nearestResistancePercent": 2.2828873761633144,
-      "macdHistogram": 0.4318703248222717,
+      "macdHistogram": 0.43187023515920564,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -2079,7 +2177,7 @@
       "sectorEtf": "XLI",
       "sectorName": "Industrial",
       "indexName": "NASDAQ100",
-      "rsi14": 65.72233614277664,
+      "rsi14": 65.72233707557382,
       "volumeRatio": 0.5173485282604661,
       "dailyVolumeRatio": 0.24512485022867395,
       "isUptrend": false,
@@ -2090,9 +2188,9 @@
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.1517682156860348,
+      "stockVolatilityRatio": 0.15176827639348348,
       "percentFromYearHigh": -1.4710345136481138,
-      "macdHistogram": 0.5720495016068767,
+      "macdHistogram": 0.5720495231470437,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -2163,7 +2261,7 @@
       "sectorEtf": "XLC",
       "sectorName": "Comunicación / Medios",
       "indexName": "NASDAQ100",
-      "rsi14": 50.80232141631034,
+      "rsi14": 50.802321399604715,
       "volumeRatio": 0.47606206697296044,
       "dailyVolumeRatio": 0.317598206334286,
       "isUptrend": false,
@@ -2185,7 +2283,7 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.5672335953684244,
       "percentFromYearHigh": -22.406006744147202,
-      "macdHistogram": 2.038906621511364,
+      "macdHistogram": 2.038906659252012,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -2369,11 +2467,11 @@
       "sectorEtf": "XLK",
       "sectorName": "Tecnología",
       "indexName": "NASDAQ100",
-      "rsi14": 56.30037651154395,
+      "rsi14": 56.30037533612003,
       "volumeRatio": 0.5006104139637599,
       "dailyVolumeRatio": 0.28583198586347625,
       "isUptrend": true,
-      "trendQuality": 0.8823650739956607,
+      "trendQuality": 0.882365046291525,
       "yearChangePercent": 32.998265547202735,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
@@ -2396,7 +2494,7 @@
       "stockVolatilityRatio": 0.4497117732950413,
       "percentFromYearHigh": -4.730753385769926,
       "nearestSupportPercent": 29.098572317723637,
-      "macdHistogram": -2.12509341870712,
+      "macdHistogram": -2.125093135281702,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "deathCrossDate": "2026-12-18T14:30:00Z",
@@ -2475,7 +2573,7 @@
       "sectorEtf": "XLK",
       "sectorName": "Tecnología",
       "indexName": "NASDAQ100",
-      "rsi14": 46.813396779949265,
+      "rsi14": 46.813396577816135,
       "volumeRatio": 0.5239775755767132,
       "dailyVolumeRatio": 0.2587330231163257,
       "isUptrend": false,
@@ -2496,9 +2594,9 @@
       "hchState": "FORMING",
       "doubleTopBottomPattern": "DOUBLE_BOTTOM",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.3080003525680995,
+      "stockVolatilityRatio": 0.30800033059025944,
       "percentFromYearHigh": -16.904983604828608,
-      "macdHistogram": -9.300125247005225,
+      "macdHistogram": -9.300125093743498,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -2663,201 +2761,6 @@
         "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 66% de su media, MACD sin dato (semanal, ver aviso) → valor -1.0 × 10% = -10.00 pts",
         "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Ha caído bastante menos que su propio sector (47.5 puntos de diferencia); Cruz dorada (23 dic 2026): SMA20 cruza por encima de la SMA50 +10 → 37.5 pasa a 47.5",
-        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
-      ]
-    },
-    {
-      "symbol": "STX",
-      "name": "Seagate Technology",
-      "sectorEtf": "XLK",
-      "sectorName": "Tecnología",
-      "indexName": "NASDAQ100",
-      "rsi14": 47.35490526893954,
-      "volumeRatio": 0.46912122974086723,
-      "dailyVolumeRatio": 0.383035256479927,
-      "isUptrend": false,
-      "isBuyOpportunity": false,
-      "exhaustionConfidence": 45,
-      "exhaustionReasons": [
-        "Caída de 57.4%% desde el máximo reciente (2026-08-17T04:00:00Z)",
-        "Mínimos ascendentes tras el suelo del 2026-11-23T05:00:00Z (la presión vendedora se agota)"
-      ],
-      "declinePercentFromRecentHigh": -57.35792963223885,
-      "recentHigh": 1011.8703999162948,
-      "recentLow": 431.48248796285253,
-      "recentLowDate": "2026-11-23T05:00:00Z",
-      "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 25.44,
-      "isSectorInFavor": false,
-      "hchState": "NONE",
-      "doubleTopBottomPattern": "NONE",
-      "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.8803362575330262,
-      "percentFromYearHigh": -46.88088425528357,
-      "macdHistogram": -11.167412460780241,
-      "shortTermBullish": false,
-      "declineAccelerating": false,
-      "momentumPriceDivergence": "NONE",
-      "shortTermFlagPattern": "NONE",
-      "longTermFlagPattern": "BULLISH",
-      "consolidatedBearishMonthsCount": 3,
-      "combinedScore": 47.5,
-      "rewardScore": 15.0,
-      "riskScore": 40.0,
-      "ratingOutOf10": 5,
-      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (47). Riesgo (volatilidad): volatilidad propia 0.88x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 47% de su media, MACD bajista.",
-      "penaltyWarnings": [],
-      "bonusWarnings": [
-        "Ha caído bastante menos que su propio sector (74.9 puntos de diferencia)",
-        "Patrón de Bandera Alcista a Largo Plazo +10"
-      ],
-      "factors": [
-        {
-          "label": "Macrotendencia",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "Tendencia (corto plazo, 3 meses)",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "RSI",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Valoración PER",
-          "grade": "UNKNOWN",
-          "valueText": "—"
-        },
-        {
-          "label": "Riesgo (volatilidad)",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Giro",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Volumen / MACD",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        }
-      ],
-      "rewardBreakdown": [
-        "RSI (peso 15%): RSI en zona neutra (47) → valor 1.0 × 15% = +15.00 pts",
-        "Valoración PER (peso 15%): sin dato, no puntúa",
-        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.88x lo habitual → valor 0.0 × 15% = +0.00 pts",
-        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
-        "PUNTUACIÓN TOTAL (0-100) = (-0.25 + 1) × 50 = 37.5"
-      ],
-      "riskBreakdown": [
-        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
-        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
-        "Volumen / MACD (peso 10%): volumen 47% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Ha caído bastante menos que su propio sector (74.9 puntos de diferencia); Patrón de Bandera Alcista a Largo Plazo +10 → 37.5 pasa a 47.5",
-        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "sectorEtf": "SMH",
-      "sectorName": "Semiconductores",
-      "indexName": "NASDAQ100",
-      "rsi14": 44.99422189268407,
-      "volumeRatio": 0.4986599872936125,
-      "dailyVolumeRatio": 0.27857406664886686,
-      "isUptrend": false,
-      "isBuyOpportunity": false,
-      "exhaustionConfidence": 60,
-      "exhaustionReasons": [
-        "Caída de 60.9%% desde el máximo reciente (2026-10-05T04:00:00Z)",
-        "Mínimos ascendentes tras el suelo del 2026-11-23T05:00:00Z (la presión vendedora se agota)",
-        "En el mínimo del 2026-11-23 el RSI llegó a sobreventa (39) — no es el RSI de ahora, que puede ser distinto"
-      ],
-      "declinePercentFromRecentHigh": -60.89885904751968,
-      "recentHigh": 301.2699890136719,
-      "recentLow": 117.80000305175781,
-      "recentLowDate": "2026-11-23T05:00:00Z",
-      "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 25.44,
-      "isSectorInFavor": false,
-      "hchState": "NONE",
-      "doubleTopBottomPattern": "NONE",
-      "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.9119481992421425,
-      "percentFromYearHigh": -50.89567876826341,
-      "macdHistogram": -6.837689557305184,
-      "shortTermBullish": false,
-      "declineAccelerating": false,
-      "momentumPriceDivergence": "NONE",
-      "shortTermFlagPattern": "NONE",
-      "longTermFlagPattern": "BULLISH",
-      "consolidatedBearishMonthsCount": 3,
-      "combinedScore": 47.5,
-      "rewardScore": 15.0,
-      "riskScore": 40.0,
-      "ratingOutOf10": 5,
-      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (45). Riesgo (volatilidad): volatilidad propia 0.91x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 50% de su media, MACD bajista.",
-      "penaltyWarnings": [],
-      "bonusWarnings": [
-        "Ha caído bastante menos que su propio sector (90.0 puntos de diferencia)",
-        "Patrón de Bandera Alcista a Largo Plazo +10"
-      ],
-      "factors": [
-        {
-          "label": "Macrotendencia",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "Tendencia (corto plazo, 3 meses)",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "RSI",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Valoración PER",
-          "grade": "UNKNOWN",
-          "valueText": "—"
-        },
-        {
-          "label": "Riesgo (volatilidad)",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Giro",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Volumen / MACD",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        }
-      ],
-      "rewardBreakdown": [
-        "RSI (peso 15%): RSI en zona neutra (45) → valor 1.0 × 15% = +15.00 pts",
-        "Valoración PER (peso 15%): sin dato, no puntúa",
-        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.91x lo habitual → valor 0.0 × 15% = +0.00 pts",
-        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
-        "PUNTUACIÓN TOTAL (0-100) = (-0.25 + 1) × 50 = 37.5"
-      ],
-      "riskBreakdown": [
-        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
-        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
-        "Volumen / MACD (peso 10%): volumen 50% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Ha caído bastante menos que su propio sector (90.0 puntos de diferencia); Patrón de Bandera Alcista a Largo Plazo +10 → 37.5 pasa a 47.5",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -3063,7 +2966,7 @@
       "sectorEtf": "SMH",
       "sectorName": "Semiconductores",
       "indexName": "NASDAQ100",
-      "rsi14": 41.055641148926135,
+      "rsi14": 41.05564075295687,
       "volumeRatio": 0.6344710109296081,
       "dailyVolumeRatio": 0.39834858459862443,
       "isUptrend": false,
@@ -3083,9 +2986,9 @@
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.7876360944066186,
+      "stockVolatilityRatio": 0.7876360576797905,
       "percentFromYearHigh": -53.21011476819789,
-      "macdHistogram": -9.543775207885567,
+      "macdHistogram": -9.543774765404198,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -3357,103 +3260,12 @@
       ]
     },
     {
-      "symbol": "SHOP",
-      "name": "Shopify",
-      "sectorEtf": "XLK",
-      "sectorName": "Tecnología",
-      "indexName": "NASDAQ100",
-      "rsi14": 60.415598250975535,
-      "volumeRatio": 1.1438071824559972,
-      "dailyVolumeRatio": 0.338889676220436,
-      "isUptrend": false,
-      "isBuyOpportunity": false,
-      "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 25.44,
-      "isSectorInFavor": false,
-      "hchState": "FORMING",
-      "doubleTopBottomPattern": "NONE",
-      "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.4978895239049445,
-      "percentFromYearHigh": -5.111107141344851,
-      "nearestSupportPercent": 29.496775494736166,
-      "macdHistogram": 2.2583499370346463,
-      "shortTermBullish": false,
-      "declineAccelerating": false,
-      "goldenCrossDate": "2026-12-23T14:30:00Z",
-      "momentumPriceDivergence": "NONE",
-      "shortTermFlagPattern": "NONE",
-      "longTermFlagPattern": "NONE",
-      "consolidatedBearishMonthsCount": 3,
-      "combinedScore": 45.5,
-      "rewardScore": 15.0,
-      "riskScore": 30.0,
-      "ratingOutOf10": 5,
-      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (60). Riesgo (volatilidad): volatilidad propia 0.50x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 114% de su media, MACD alcista.",
-      "penaltyWarnings": [
-        "Patrón de Hombro-Cabeza-Hombro en Formación -7"
-      ],
-      "bonusWarnings": [
-        "Cruz dorada (23 dic 2026): SMA20 cruza por encima de la SMA50 +10"
-      ],
-      "factors": [
-        {
-          "label": "Macrotendencia",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "Tendencia (corto plazo, 3 meses)",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "RSI",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Valoración PER",
-          "grade": "UNKNOWN",
-          "valueText": "—"
-        },
-        {
-          "label": "Riesgo (volatilidad)",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Giro",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Volumen / MACD",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        }
-      ],
-      "rewardBreakdown": [
-        "RSI (peso 15%): RSI en zona neutra (60) → valor 1.0 × 15% = +15.00 pts",
-        "Valoración PER (peso 15%): sin dato, no puntúa",
-        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.50x lo habitual → valor 0.0 × 15% = +0.00 pts",
-        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
-        "Volumen / MACD (peso 10%): volumen 114% de su media, MACD alcista → valor 0.0 × 10% = +0.00 pts",
-        "PUNTUACIÓN TOTAL (0-100) = (-0.15 + 1) × 50 = 42.5"
-      ],
-      "riskBreakdown": [
-        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
-        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Patrón de Hombro-Cabeza-Hombro en Formación -7; Cruz dorada (23 dic 2026): SMA20 cruza por encima de la SMA50 +10 → 42.5 pasa a 45.5",
-        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
-      ]
-    },
-    {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
       "sectorEtf": "SMH",
       "sectorName": "Semiconductores",
       "indexName": "NASDAQ100",
-      "rsi14": 55.91277097292283,
+      "rsi14": 55.91277100677276,
       "volumeRatio": 0.5464394501011438,
       "dailyVolumeRatio": 0.31235800433614186,
       "isUptrend": false,
@@ -3474,10 +3286,10 @@
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.7201492978150609,
-      "percentFromYearHigh": -19.04858260302448,
+      "percentFromYearHigh": -19.048574823614004,
       "nearestSupportPercent": 20.34612299422988,
       "candlestickPattern": "BULLISH_ENGULFING",
-      "macdHistogram": 3.544048915547855,
+      "macdHistogram": 3.5440488890175588,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -3658,7 +3470,7 @@
       "sectorEtf": "XLP",
       "sectorName": "Consumo básico",
       "indexName": "NASDAQ100",
-      "rsi14": 62.78074553122248,
+      "rsi14": 62.780745556373404,
       "volumeRatio": 0.5216167017975133,
       "dailyVolumeRatio": 0.315717742086738,
       "isUptrend": false,
@@ -3679,9 +3491,9 @@
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.31885751540300117,
+      "stockVolatilityRatio": 0.3188575240782471,
       "percentFromYearHigh": -5.844695602936454,
-      "macdHistogram": 6.48110555680255,
+      "macdHistogram": 6.481104477905653,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -3755,7 +3567,7 @@
       "sectorEtf": "SMH",
       "sectorName": "Semiconductores",
       "indexName": "NASDAQ100",
-      "rsi14": 39.183091220590676,
+      "rsi14": 39.18309154165759,
       "volumeRatio": 0.6803655941279336,
       "dailyVolumeRatio": 0.28951994585736923,
       "isUptrend": false,
@@ -3776,9 +3588,9 @@
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.8384321514461511,
+      "stockVolatilityRatio": 0.8384321370314639,
       "percentFromYearHigh": -57.48585924063329,
-      "macdHistogram": -8.345850021000679,
+      "macdHistogram": -8.345850011021199,
       "shortTermBullish": false,
       "declineAccelerating": true,
       "momentumPriceDivergence": "NONE",
@@ -3855,7 +3667,7 @@
       "sectorEtf": "SMH",
       "sectorName": "Semiconductores",
       "indexName": "NASDAQ100",
-      "rsi14": 38.454301587673704,
+      "rsi14": 38.454301879037104,
       "volumeRatio": 0.593378776562611,
       "dailyVolumeRatio": 0.32260416571726924,
       "isUptrend": false,
@@ -3880,7 +3692,7 @@
       "stockVolatilityRatio": 0.7843688277938156,
       "percentFromYearHigh": -58.79600771566999,
       "nearestSupportPercent": 5.340946106509905,
-      "macdHistogram": -12.886230998899979,
+      "macdHistogram": -12.88623115287265,
       "shortTermBullish": false,
       "declineAccelerating": true,
       "momentumPriceDivergence": "NONE",
@@ -3957,12 +3769,12 @@
       "sectorEtf": "SMH",
       "sectorName": "Semiconductores",
       "indexName": "NASDAQ100",
-      "rsi14": 55.33444935229706,
+      "rsi14": 55.33444940681432,
       "volumeRatio": 0.4712473682308346,
       "dailyVolumeRatio": 0.2613737553630697,
       "isUptrend": true,
-      "trendQuality": 0.5065930510982269,
-      "yearChangePercent": 58.489017187418845,
+      "trendQuality": 0.5065930605839908,
+      "yearChangePercent": 58.48903017166693,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
       "stockPe": 38.3,
@@ -3977,7 +3789,7 @@
       "nearestSupportPercent": 8.220100907689512,
       "nearestResistancePercent": 11.611769140378481,
       "marketTrap": "BEAR_TRAP",
-      "macdHistogram": -0.1273330994634545,
+      "macdHistogram": -0.12733312388462803,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -4155,11 +3967,11 @@
       "sectorEtf": "XLI",
       "sectorName": "Industrial",
       "indexName": "NASDAQ100",
-      "rsi14": 57.28506162632825,
+      "rsi14": 57.285060951245995,
       "volumeRatio": 0.49762555354384147,
       "dailyVolumeRatio": 0.28594527080064236,
       "isUptrend": true,
-      "trendQuality": 0.7869089421547799,
+      "trendQuality": 0.7869089853772157,
       "yearChangePercent": 27.808302255735555,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
@@ -4173,7 +3985,7 @@
       "percentFromYearHigh": -6.664297084580182,
       "nearestSupportPercent": 10.061777483718394,
       "candlestickPattern": "DOJI",
-      "macdHistogram": -0.1783129450109564,
+      "macdHistogram": -0.17831291248961678,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "deathCrossDate": "2026-12-18T14:30:00Z",
@@ -4346,112 +4158,6 @@
         "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 39% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
         "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Patrón de Hombro-Cabeza-Hombro en Formación -7; Patrón de Doble Suelo Detectado (23 mar 2026 y 8 jun 2026) +10; Ha caído bastante menos que su propio sector (39.9 puntos de diferencia) → 37.5 pasa a 40.5",
-        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
-      ]
-    },
-    {
-      "symbol": "HON",
-      "name": "Honeywell International",
-      "sectorEtf": "XLI",
-      "sectorName": "Industrial",
-      "indexName": "NASDAQ100",
-      "rsi14": 57.89097196063821,
-      "volumeRatio": 0.4000702340922279,
-      "dailyVolumeRatio": 0.29464468708809444,
-      "isUptrend": false,
-      "isBuyOpportunity": true,
-      "exhaustionConfidence": 70,
-      "exhaustionReasons": [
-        "Caída de 21.6%% desde el máximo reciente (2026-07-27T04:00:00Z)",
-        "Mínimos ascendentes tras el suelo del 2026-09-14T04:00:00Z (la presión vendedora se agota)",
-        "Ya recuperado un 71% del camino hacia la próxima resistencia (250.34)"
-      ],
-      "declinePercentFromRecentHigh": -21.598792734258648,
-      "nextResistanceTarget": 250.34022350055713,
-      "recentHigh": 250.4590505398334,
-      "recentLow": 196.36291932954268,
-      "recentLowDate": "2026-09-14T04:00:00Z",
-      "recoveryProgressToResistancePercent": 71.39495971278225,
-      "stockPe": 10.03,
-      "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 34.24,
-      "isSectorInFavor": false,
-      "hchState": "FORMING",
-      "doubleTopBottomPattern": "DOUBLE_TOP",
-      "tripleTopBottomPattern": "TRIPLE_TOP",
-      "stockVolatilityRatio": 0.40421832399796287,
-      "percentFromYearHigh": -8.697854930188326,
-      "nearestSupportPercent": 8.267409015392767,
-      "nearestResistancePercent": 6.573107707647259,
-      "marketTrap": "BEAR_TRAP",
-      "macdHistogram": 2.4458890334752654,
-      "shortTermBullish": true,
-      "declineAccelerating": false,
-      "momentumPriceDivergence": "NONE",
-      "shortTermFlagPattern": "NONE",
-      "longTermFlagPattern": "NONE",
-      "consolidatedBearishMonthsCount": 2,
-      "combinedScore": 40.5,
-      "rewardScore": 60.0,
-      "riskScore": 25.0,
-      "ratingOutOf10": 4,
-      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia claramente alcista en los últimos 3 meses. RSI: RSI en zona neutra (58). Valoración PER: PER 10.0x frente a rango típico del sector 18-24x · deuda sin dato, no incluida. Riesgo (volatilidad): volatilidad propia 0.40x lo habitual. Giro: agotamiento bajista detectado (posible giro al alza). Volumen / MACD: volumen 40% de su media, MACD alcista.",
-      "penaltyWarnings": [
-        "Patrón de Triple Techo Detectado (25 may 2026, 29 jun 2026 y 27 jul 2026) -20",
-        "Patrón de Hombro-Cabeza-Hombro en Formación -7"
-      ],
-      "bonusWarnings": [
-        "Ha caído bastante menos que su propio sector (30.9 puntos de diferencia)"
-      ],
-      "factors": [
-        {
-          "label": "Macrotendencia",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "Tendencia (corto plazo, 3 meses)",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "RSI",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Valoración PER",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Riesgo (volatilidad)",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Giro",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Volumen / MACD",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        }
-      ],
-      "rewardBreakdown": [
-        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia claramente alcista en los últimos 3 meses → valor 1.0 × 15% = +15.00 pts",
-        "RSI (peso 15%): RSI en zona neutra (58) → valor 1.0 × 15% = +15.00 pts",
-        "Valoración PER (peso 15%): PER 10.0x frente a rango típico del sector 18-24x · deuda sin dato, no incluida → valor 1.0 × 15% = +15.00 pts",
-        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.40x lo habitual → valor 0.0 × 15% = +0.00 pts",
-        "Giro (peso 15%): agotamiento bajista detectado (posible giro al alza) → valor 1.0 × 15% = +15.00 pts",
-        "PUNTUACIÓN TOTAL (0-100) = (0.35 + 1) × 50 = 67.5"
-      ],
-      "riskBreakdown": [
-        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
-        "Volumen / MACD (peso 10%): volumen 40% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Patrón de Triple Techo Detectado (25 may 2026, 29 jun 2026 y 27 jul 2026) -20; Patrón de Hombro-Cabeza-Hombro en Formación -7; Ha caído bastante menos que su propio sector (30.9 puntos de diferencia) → 67.5 pasa a 40.5",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -4658,7 +4364,7 @@
       "sectorEtf": "SMH",
       "sectorName": "Semiconductores",
       "indexName": "NASDAQ100",
-      "rsi14": 43.53860829754393,
+      "rsi14": 43.538608229121266,
       "volumeRatio": 0.528129803877467,
       "dailyVolumeRatio": 0.29909383434936887,
       "isUptrend": false,
@@ -4681,7 +4387,7 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.8181731254874468,
       "percentFromYearHigh": -53.75773834738378,
-      "macdHistogram": -2.2954405992657563,
+      "macdHistogram": -2.2954405773264703,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -4751,54 +4457,51 @@
       ]
     },
     {
-      "symbol": "WDAY",
-      "name": "Workday, Inc.",
-      "sectorEtf": "XLK",
-      "sectorName": "Tecnología",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "sectorEtf": "SMH",
+      "sectorName": "Semiconductores",
       "indexName": "NASDAQ100",
-      "rsi14": 44.89473211585114,
-      "volumeRatio": 0.42519417670045234,
-      "dailyVolumeRatio": 0.3158030524134706,
+      "rsi14": 44.99422189268407,
+      "volumeRatio": 0.4986599872936125,
+      "dailyVolumeRatio": 0.27857406664886686,
       "isUptrend": false,
       "isBuyOpportunity": false,
-      "exhaustionConfidence": 45,
+      "exhaustionConfidence": 60,
       "exhaustionReasons": [
-        "Caída de 31.6%% desde el máximo reciente (2026-08-10T04:00:00Z)",
-        "Mínimos ascendentes tras el suelo del 2026-12-14T05:00:00Z (la presión vendedora se agota)"
+        "Caída de 60.9%% desde el máximo reciente (2026-10-05T04:00:00Z)",
+        "Mínimos ascendentes tras el suelo del 2026-11-23T05:00:00Z (la presión vendedora se agota)",
+        "En el mínimo del 2026-11-23 el RSI llegó a sobreventa (39) — no es el RSI de ahora, que puede ser distinto"
       ],
-      "declinePercentFromRecentHigh": -31.57062094597246,
-      "recentHigh": 227.49000549316406,
-      "recentLow": 155.6699981689453,
-      "recentLowDate": "2026-12-14T05:00:00Z",
-      "stockPe": 33.59,
+      "declinePercentFromRecentHigh": -60.89885904751968,
+      "recentHigh": 301.2699890136719,
+      "recentLow": 117.80000305175781,
+      "recentLowDate": "2026-11-23T05:00:00Z",
+      "stockPe": 102.02,
       "hasNegativeTrailingEarnings": false,
       "sectorAveragePe": 25.44,
       "isSectorInFavor": false,
-      "hchState": "CONFIRMED",
-      "doubleTopBottomPattern": "DOUBLE_BOTTOM",
+      "hchState": "NONE",
+      "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.15039736777036383,
-      "percentFromYearHigh": -26.875905715992282,
-      "nearestSupportPercent": 32.9906840211728,
-      "candlestickPattern": "DOJI",
-      "macdHistogram": -4.416966867289242,
+      "stockVolatilityRatio": 0.9119481992421425,
+      "percentFromYearHigh": -50.89567876826341,
+      "macdHistogram": -6.837689557305184,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
       "shortTermFlagPattern": "NONE",
-      "longTermFlagPattern": "NONE",
+      "longTermFlagPattern": "BULLISH",
       "consolidatedBearishMonthsCount": 3,
       "combinedScore": 40.0,
-      "rewardScore": 30.0,
-      "riskScore": 40.0,
+      "rewardScore": 15.0,
+      "riskScore": 55.0,
       "ratingOutOf10": 4,
-      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (45). Valoración PER: PER 33.6x frente a rango típico del sector 28-40x · deuda sin dato, no incluida. Riesgo (volatilidad): volatilidad propia 0.15x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 43% de su media, MACD bajista.",
-      "penaltyWarnings": [
-        "Patrón de Hombro-Cabeza-Hombro Confirmado (11 nov 2024, 9 dic 2024, 12 may 2025) -15"
-      ],
+      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (45). Valoración PER: PER 102.0x frente a rango típico del sector 25-35x · deuda sin dato, no incluida. Riesgo (volatilidad): volatilidad propia 0.91x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 50% de su media, MACD bajista.",
+      "penaltyWarnings": [],
       "bonusWarnings": [
-        "Patrón de Doble Suelo Detectado (11 may 2026 y 22 jun 2026) +10",
-        "Ha caído bastante menos que su propio sector (49.1 puntos de diferencia)"
+        "Ha caído bastante menos que su propio sector (90.0 puntos de diferencia)",
+        "Patrón de Bandera Alcista a Largo Plazo +10"
       ],
       "factors": [
         {
@@ -4818,8 +4521,8 @@
         },
         {
           "label": "Valoración PER",
-          "grade": "GOOD",
-          "valueText": "+1.0"
+          "grade": "BAD",
+          "valueText": "-1.0"
         },
         {
           "label": "Riesgo (volatilidad)",
@@ -4839,72 +4542,58 @@
       ],
       "rewardBreakdown": [
         "RSI (peso 15%): RSI en zona neutra (45) → valor 1.0 × 15% = +15.00 pts",
-        "Valoración PER (peso 15%): PER 33.6x frente a rango típico del sector 28-40x · deuda sin dato, no incluida → valor 1.0 × 15% = +15.00 pts",
-        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.15x lo habitual → valor 0.0 × 15% = +0.00 pts",
+        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.91x lo habitual → valor 0.0 × 15% = +0.00 pts",
         "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
-        "PUNTUACIÓN TOTAL (0-100) = (-0.10 + 1) × 50 = 45.0"
+        "PUNTUACIÓN TOTAL (0-100) = (-0.40 + 1) × 50 = 30.0"
       ],
       "riskBreakdown": [
         "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
         "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
-        "Volumen / MACD (peso 10%): volumen 43% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Patrón de Hombro-Cabeza-Hombro Confirmado (11 nov 2024, 9 dic 2024, 12 may 2025) -15; Patrón de Doble Suelo Detectado (11 may 2026 y 22 jun 2026) +10; Ha caído bastante menos que su propio sector (49.1 puntos de diferencia) → 45.0 pasa a 40.0",
+        "Valoración PER (peso 15%): PER 102.0x frente a rango típico del sector 25-35x · deuda sin dato, no incluida → valor -1.0 × 15% = -15.00 pts",
+        "Volumen / MACD (peso 10%): volumen 50% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Ha caído bastante menos que su propio sector (90.0 puntos de diferencia); Patrón de Bandera Alcista a Largo Plazo +10 → 30.0 pasa a 40.0",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
     {
-      "symbol": "LIN",
-      "name": "Linde plc",
-      "sectorEtf": "XLB",
-      "sectorName": "Materiales",
+      "symbol": "SHOP",
+      "name": "Shopify",
+      "sectorEtf": "XLK",
+      "sectorName": "Tecnología",
       "indexName": "NASDAQ100",
-      "rsi14": 54.01978466891284,
-      "volumeRatio": 0.49863285818923697,
-      "dailyVolumeRatio": 0.2746994255867483,
+      "rsi14": 60.415598250975535,
+      "volumeRatio": 1.1438071824559972,
+      "dailyVolumeRatio": 0.338889676220436,
       "isUptrend": false,
-      "isBuyOpportunity": true,
-      "exhaustionConfidence": 85,
-      "exhaustionReasons": [
-        "Caída de 16.9%% desde el máximo reciente (2026-07-06T04:00:00Z)",
-        "Mínimos ascendentes tras el suelo del 2026-09-14T04:00:00Z (la presión vendedora se agota)",
-        "Volumen en aumento durante la recuperación (posible acumulación)",
-        "Ya recuperado un 72% del camino hacia la próxima resistencia (532.85)"
-      ],
-      "declinePercentFromRecentHigh": -16.87601383990038,
-      "nextResistanceTarget": 532.8493666174718,
-      "recentHigh": 544.7295840380277,
-      "recentLow": 452.8009440457384,
-      "recentLowDate": "2026-09-14T04:00:00Z",
-      "recoveryProgressToResistancePercent": 71.79285127877945,
+      "isBuyOpportunity": false,
+      "stockPe": 106.8,
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 17.59,
+      "sectorAveragePe": 25.44,
       "isSectorInFavor": false,
-      "hchState": "NONE",
+      "hchState": "FORMING",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.7258133630116335,
-      "percentFromYearHigh": -6.32600028236216,
-      "nearestSupportPercent": 8.812391979168972,
-      "nearestResistancePercent": 4.4249863973863715,
-      "candlestickPattern": "DOJI",
-      "macdHistogram": 0.18766745047902944,
+      "stockVolatilityRatio": 0.4978895239049445,
+      "percentFromYearHigh": -5.111107141344851,
+      "nearestSupportPercent": 29.496775494736166,
+      "macdHistogram": 2.2583499370346463,
       "shortTermBullish": false,
       "declineAccelerating": false,
-      "deathCrossDate": "2026-12-24T14:30:00Z",
+      "goldenCrossDate": "2026-12-23T14:30:00Z",
       "momentumPriceDivergence": "NONE",
       "shortTermFlagPattern": "NONE",
       "longTermFlagPattern": "NONE",
-      "consolidatedBearishMonthsCount": 2,
-      "combinedScore": 37.5,
-      "rewardScore": 30.0,
-      "riskScore": 25.0,
+      "consolidatedBearishMonthsCount": 3,
+      "combinedScore": 38.0,
+      "rewardScore": 15.0,
+      "riskScore": 45.0,
       "ratingOutOf10": 4,
-      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, pero con agotamiento/giro al alza detectado — no penaliza. RSI: RSI en zona neutra (54). Riesgo (volatilidad): volatilidad propia 0.73x lo habitual. Giro: agotamiento bajista detectado (posible giro al alza). Volumen / MACD: volumen 50% de su media, MACD alcista.",
+      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (60). Valoración PER: PER 106.8x frente a rango típico del sector 28-40x · deuda sin dato, no incluida. Riesgo (volatilidad): volatilidad propia 0.50x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 114% de su media, MACD alcista.",
       "penaltyWarnings": [
-        "SMA20 cruza por debajo de la SMA50 (24 dic 2026) -15"
+        "Patrón de Hombro-Cabeza-Hombro en Formación -7"
       ],
       "bonusWarnings": [
-        "Ha caído bastante menos que su propio sector (24.8 puntos de diferencia)"
+        "Cruz dorada (23 dic 2026): SMA20 cruza por encima de la SMA50 +10"
       ],
       "factors": [
         {
@@ -4914,8 +4603,8 @@
         },
         {
           "label": "Tendencia (corto plazo, 3 meses)",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
+          "grade": "BAD",
+          "valueText": "-1.0"
         },
         {
           "label": "RSI",
@@ -4924,8 +4613,8 @@
         },
         {
           "label": "Valoración PER",
-          "grade": "UNKNOWN",
-          "valueText": "—"
+          "grade": "BAD",
+          "valueText": "-1.0"
         },
         {
           "label": "Riesgo (volatilidad)",
@@ -4934,27 +4623,27 @@
         },
         {
           "label": "Giro",
-          "grade": "GOOD",
-          "valueText": "+1.0"
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
         },
         {
           "label": "Volumen / MACD",
-          "grade": "BAD",
-          "valueText": "-1.0"
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
         }
       ],
       "rewardBreakdown": [
-        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, pero con agotamiento/giro al alza detectado — no penaliza → valor 0.0 × 15% = +0.00 pts",
-        "RSI (peso 15%): RSI en zona neutra (54) → valor 1.0 × 15% = +15.00 pts",
-        "Valoración PER (peso 15%): sin dato, no puntúa",
-        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.73x lo habitual → valor 0.0 × 15% = +0.00 pts",
-        "Giro (peso 15%): agotamiento bajista detectado (posible giro al alza) → valor 1.0 × 15% = +15.00 pts",
-        "PUNTUACIÓN TOTAL (0-100) = (0.05 + 1) × 50 = 52.5"
+        "RSI (peso 15%): RSI en zona neutra (60) → valor 1.0 × 15% = +15.00 pts",
+        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.50x lo habitual → valor 0.0 × 15% = +0.00 pts",
+        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
+        "Volumen / MACD (peso 10%): volumen 114% de su media, MACD alcista → valor 0.0 × 10% = +0.00 pts",
+        "PUNTUACIÓN TOTAL (0-100) = (-0.30 + 1) × 50 = 35.0"
       ],
       "riskBreakdown": [
         "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
-        "Volumen / MACD (peso 10%): volumen 50% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): SMA20 cruza por debajo de la SMA50 (24 dic 2026) -15; Ha caído bastante menos que su propio sector (24.8 puntos de diferencia) → 52.5 pasa a 37.5",
+        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
+        "Valoración PER (peso 15%): PER 106.8x frente a rango típico del sector 28-40x · deuda sin dato, no incluida → valor -1.0 × 15% = -15.00 pts",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Patrón de Hombro-Cabeza-Hombro en Formación -7; Cruz dorada (23 dic 2026): SMA20 cruza por encima de la SMA50 +10 → 35.0 pasa a 38.0",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -4964,7 +4653,7 @@
       "sectorEtf": "XLY",
       "sectorName": "Consumo discrecional",
       "indexName": "NASDAQ100",
-      "rsi14": 40.70676327704183,
+      "rsi14": 40.706763471422505,
       "volumeRatio": 0.4249879384644329,
       "dailyVolumeRatio": 0.3147333905240724,
       "isUptrend": false,
@@ -4987,10 +4676,10 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.10895556420475261,
       "percentFromYearHigh": -30.64675906436013,
-      "nearestSupportPercent": 1.6652622958349979,
+      "nearestSupportPercent": 1.6652669878229422,
       "candlestickPattern": "HAMMER",
       "marketTrap": "BEAR_TRAP",
-      "macdHistogram": -0.36516099200538044,
+      "macdHistogram": -0.3651610133647267,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -5268,7 +4957,7 @@
       "sectorEtf": "XLY",
       "sectorName": "Consumo discrecional",
       "indexName": "NASDAQ100",
-      "rsi14": 40.47046955620893,
+      "rsi14": 40.470470013263736,
       "volumeRatio": 0.6242413282318351,
       "dailyVolumeRatio": 0.48146495827356994,
       "isUptrend": false,
@@ -5291,7 +4980,7 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.7420047110902406,
       "percentFromYearHigh": -23.113938022143575,
-      "macdHistogram": -4.576351244537696,
+      "macdHistogram": -4.57635132900708,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -5356,6 +5045,92 @@
         "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 62% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
         "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Ha caído bastante menos que su propio sector (29.4 puntos de diferencia) → 37.5 pasa a 37.5",
+        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
+      ]
+    },
+    {
+      "symbol": "MPWR",
+      "name": "Monolithic Power Systems",
+      "sectorEtf": "SMH",
+      "sectorName": "Semiconductores",
+      "indexName": "NASDAQ100",
+      "rsi14": 55.424249308691714,
+      "volumeRatio": 0.685602639485374,
+      "dailyVolumeRatio": 0.416140617530613,
+      "isUptrend": false,
+      "isBuyOpportunity": false,
+      "hasNegativeTrailingEarnings": false,
+      "sectorAveragePe": 25.44,
+      "isSectorInFavor": false,
+      "hchState": "NONE",
+      "doubleTopBottomPattern": "NONE",
+      "tripleTopBottomPattern": "NONE",
+      "stockVolatilityRatio": 1.0381159079812345,
+      "percentFromYearHigh": -15.464089194502078,
+      "nearestResistancePercent": 4.0067659674389615,
+      "marketTrap": "BULL_TRAP",
+      "macdHistogram": 21.924603125801845,
+      "shortTermBullish": false,
+      "declineAccelerating": false,
+      "momentumPriceDivergence": "NONE",
+      "shortTermFlagPattern": "NONE",
+      "longTermFlagPattern": "NONE",
+      "consolidatedBearishMonthsCount": 2,
+      "combinedScore": 37.5,
+      "rewardScore": 15.0,
+      "riskScore": 40.0,
+      "ratingOutOf10": 4,
+      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (55). Riesgo (volatilidad): volatilidad propia 1.04x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 69% de su media, MACD alcista.",
+      "penaltyWarnings": [],
+      "bonusWarnings": [],
+      "factors": [
+        {
+          "label": "Macrotendencia",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "Tendencia (corto plazo, 3 meses)",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "RSI",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Valoración PER",
+          "grade": "UNKNOWN",
+          "valueText": "—"
+        },
+        {
+          "label": "Riesgo (volatilidad)",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Giro",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Volumen / MACD",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        }
+      ],
+      "rewardBreakdown": [
+        "RSI (peso 15%): RSI en zona neutra (55) → valor 1.0 × 15% = +15.00 pts",
+        "Valoración PER (peso 15%): sin dato, no puntúa",
+        "Riesgo (volatilidad) (peso 15%): volatilidad propia 1.04x lo habitual → valor 0.0 × 15% = +0.00 pts",
+        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
+        "PUNTUACIÓN TOTAL (0-100) = (-0.25 + 1) × 50 = 37.5"
+      ],
+      "riskBreakdown": [
+        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
+        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
+        "Volumen / MACD (peso 10%): volumen 69% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -5553,7 +5328,7 @@
       "sectorEtf": "XLU",
       "sectorName": "Utilities",
       "indexName": "NASDAQ100",
-      "rsi14": 54.86673243302371,
+      "rsi14": 54.86673337469144,
       "volumeRatio": 0.6111059517874827,
       "dailyVolumeRatio": 0.26071440854273087,
       "isUptrend": false,
@@ -5566,9 +5341,9 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.4974370723066566,
       "percentFromYearHigh": -3.2870076128654384,
-      "nearestSupportPercent": 6.024519792930251,
+      "nearestSupportPercent": 6.024515144735203,
       "nearestResistancePercent": 2.843061747709146,
-      "macdHistogram": 0.28965030528531177,
+      "macdHistogram": 0.2896502670805697,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "deathCrossDate": "2026-12-28T14:30:00Z",
@@ -5837,7 +5612,7 @@
       "sectorEtf": "XLV",
       "sectorName": "Salud",
       "indexName": "NASDAQ100",
-      "rsi14": 57.946196095473304,
+      "rsi14": 57.94619683347789,
       "volumeRatio": 0.5133987410048969,
       "dailyVolumeRatio": 0.30808526645007267,
       "isUptrend": false,
@@ -5861,10 +5636,10 @@
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.24814622656256152,
-      "percentFromYearHigh": -10.293347532905981,
+      "percentFromYearHigh": -10.293339678744365,
       "nearestSupportPercent": 25.330312288368827,
       "nearestResistancePercent": 8.544609161049369,
-      "macdHistogram": 0.6239220334591655,
+      "macdHistogram": 0.6239219775957117,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -5940,11 +5715,11 @@
       "sectorEtf": "XLP",
       "sectorName": "Consumo básico",
       "indexName": "NASDAQ100",
-      "rsi14": 54.43578167449455,
+      "rsi14": 54.435781893478556,
       "volumeRatio": 0.6875444729051817,
       "dailyVolumeRatio": 0.583814158005173,
       "isUptrend": true,
-      "trendQuality": 0.6875579558086468,
+      "trendQuality": 0.6875579501954552,
       "yearChangePercent": 19.80257598493343,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
@@ -5966,7 +5741,7 @@
       "stockVolatilityRatio": 0.650983723063562,
       "percentFromYearHigh": -6.674403070709611,
       "nearestSupportPercent": 10.919231201315013,
-      "macdHistogram": -0.2235097614091055,
+      "macdHistogram": -0.22350975441434628,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "deathCrossDate": "2026-12-23T14:30:00Z",
@@ -6046,7 +5821,7 @@
       "sectorEtf": "XLI",
       "sectorName": "Industrial",
       "indexName": "NASDAQ100",
-      "rsi14": 47.0256075940787,
+      "rsi14": 47.02560718714137,
       "volumeRatio": 0.7020107349869271,
       "dailyVolumeRatio": 0.28280553143402465,
       "isUptrend": false,
@@ -6058,8 +5833,8 @@
         "En el mínimo del 2026-10-26 el RSI llegó a sobreventa (32) — no es el RSI de ahora, que puede ser distinto",
         "Volumen en aumento durante la recuperación (posible acumulación)"
       ],
-      "declinePercentFromRecentHigh": -27.94098063762117,
-      "recentHigh": 135.9997945391838,
+      "declinePercentFromRecentHigh": -27.940989122169093,
+      "recentHigh": 135.99981055240352,
       "recentLow": 98.00011827978588,
       "recentLowDate": "2026-10-26T04:00:00Z",
       "hasNegativeTrailingEarnings": false,
@@ -6068,10 +5843,10 @@
       "hchState": "FORMING",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.6473764834940607,
-      "percentFromYearHigh": -20.98517541987047,
+      "stockVolatilityRatio": 0.647376209589859,
+      "percentFromYearHigh": -20.98518472342569,
       "candlestickPattern": "DOJI",
-      "macdHistogram": 0.14945738084864368,
+      "macdHistogram": 0.14945763110459387,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -6147,11 +5922,11 @@
       "sectorEtf": "XLP",
       "sectorName": "Consumo básico",
       "indexName": "NASDAQ100",
-      "rsi14": 52.529423487891464,
+      "rsi14": 52.52942362604466,
       "volumeRatio": 0.45413260423506097,
       "dailyVolumeRatio": 0.23067948460231685,
       "isUptrend": true,
-      "trendQuality": 0.7493884088980455,
+      "trendQuality": 0.7493883945046994,
       "yearChangePercent": 22.81361610403972,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
@@ -6173,7 +5948,7 @@
       "stockVolatilityRatio": 0.15767599941826582,
       "percentFromYearHigh": -12.901546939903527,
       "candlestickPattern": "SHOOTING_STAR",
-      "macdHistogram": -0.28899693705541707,
+      "macdHistogram": -0.2889969396466867,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "deathCrossDate": "2026-12-15T14:30:00Z",
@@ -6457,6 +6232,111 @@
       ]
     },
     {
+      "symbol": "HON",
+      "name": "Honeywell International",
+      "sectorEtf": "XLI",
+      "sectorName": "Industrial",
+      "indexName": "NASDAQ100",
+      "rsi14": 57.89097016487251,
+      "volumeRatio": 0.4000702340922279,
+      "dailyVolumeRatio": 0.29464468708809444,
+      "isUptrend": false,
+      "isBuyOpportunity": true,
+      "exhaustionConfidence": 70,
+      "exhaustionReasons": [
+        "Caída de 21.6%% desde el máximo reciente (2026-07-27T04:00:00Z)",
+        "Mínimos ascendentes tras el suelo del 2026-09-14T04:00:00Z (la presión vendedora se agota)",
+        "Ya recuperado un 71% del camino hacia la próxima resistencia (250.34)"
+      ],
+      "declinePercentFromRecentHigh": -21.598792734258648,
+      "nextResistanceTarget": 250.34022350055713,
+      "recentHigh": 250.4590505398334,
+      "recentLow": 196.36291932954268,
+      "recentLowDate": "2026-09-14T04:00:00Z",
+      "recoveryProgressToResistancePercent": 71.39495971278225,
+      "hasNegativeTrailingEarnings": false,
+      "sectorAveragePe": 34.24,
+      "isSectorInFavor": false,
+      "hchState": "FORMING",
+      "doubleTopBottomPattern": "DOUBLE_TOP",
+      "tripleTopBottomPattern": "TRIPLE_TOP",
+      "stockVolatilityRatio": 0.40421819658529995,
+      "percentFromYearHigh": -8.697854930188326,
+      "nearestSupportPercent": 8.267404884418408,
+      "nearestResistancePercent": 6.573107707647259,
+      "marketTrap": "BEAR_TRAP",
+      "macdHistogram": 2.445889261830919,
+      "shortTermBullish": true,
+      "declineAccelerating": false,
+      "momentumPriceDivergence": "NONE",
+      "shortTermFlagPattern": "NONE",
+      "longTermFlagPattern": "NONE",
+      "consolidatedBearishMonthsCount": 2,
+      "combinedScore": 33.0,
+      "rewardScore": 45.0,
+      "riskScore": 25.0,
+      "ratingOutOf10": 3,
+      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia claramente alcista en los últimos 3 meses. RSI: RSI en zona neutra (58). Riesgo (volatilidad): volatilidad propia 0.40x lo habitual. Giro: agotamiento bajista detectado (posible giro al alza). Volumen / MACD: volumen 40% de su media, MACD alcista.",
+      "penaltyWarnings": [
+        "Patrón de Triple Techo Detectado (25 may 2026, 29 jun 2026 y 27 jul 2026) -20",
+        "Patrón de Hombro-Cabeza-Hombro en Formación -7"
+      ],
+      "bonusWarnings": [
+        "Ha caído bastante menos que su propio sector (30.9 puntos de diferencia)"
+      ],
+      "factors": [
+        {
+          "label": "Macrotendencia",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "Tendencia (corto plazo, 3 meses)",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "RSI",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Valoración PER",
+          "grade": "UNKNOWN",
+          "valueText": "—"
+        },
+        {
+          "label": "Riesgo (volatilidad)",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Giro",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Volumen / MACD",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        }
+      ],
+      "rewardBreakdown": [
+        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia claramente alcista en los últimos 3 meses → valor 1.0 × 15% = +15.00 pts",
+        "RSI (peso 15%): RSI en zona neutra (58) → valor 1.0 × 15% = +15.00 pts",
+        "Valoración PER (peso 15%): sin dato, no puntúa",
+        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.40x lo habitual → valor 0.0 × 15% = +0.00 pts",
+        "Giro (peso 15%): agotamiento bajista detectado (posible giro al alza) → valor 1.0 × 15% = +15.00 pts",
+        "PUNTUACIÓN TOTAL (0-100) = (0.20 + 1) × 50 = 60.0"
+      ],
+      "riskBreakdown": [
+        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
+        "Volumen / MACD (peso 10%): volumen 40% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Patrón de Triple Techo Detectado (25 may 2026, 29 jun 2026 y 27 jul 2026) -20; Patrón de Hombro-Cabeza-Hombro en Formación -7; Ha caído bastante menos que su propio sector (30.9 puntos de diferencia) → 60.0 pasa a 33.0",
+        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
+      ]
+    },
+    {
       "symbol": "VRTX",
       "name": "Vertex Pharmaceuticals",
       "sectorEtf": "XLV",
@@ -6657,6 +6537,107 @@
         "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 66% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
         "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Patrón de Doble Techo Detectado (6 jul 2026 y 17 ago 2026) -15; Ha caído bastante menos que su propio sector (67.9 puntos de diferencia); Cruz dorada (21 dic 2026): SMA20 cruza por encima de la SMA50 +10 → 37.5 pasa a 32.5",
+        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
+      ]
+    },
+    {
+      "symbol": "WDAY",
+      "name": "Workday, Inc.",
+      "sectorEtf": "XLK",
+      "sectorName": "Tecnología",
+      "indexName": "NASDAQ100",
+      "rsi14": 44.89473211585114,
+      "volumeRatio": 0.42519417670045234,
+      "dailyVolumeRatio": 0.3158030524134706,
+      "isUptrend": false,
+      "isBuyOpportunity": false,
+      "exhaustionConfidence": 45,
+      "exhaustionReasons": [
+        "Caída de 31.6%% desde el máximo reciente (2026-08-10T04:00:00Z)",
+        "Mínimos ascendentes tras el suelo del 2026-12-14T05:00:00Z (la presión vendedora se agota)"
+      ],
+      "declinePercentFromRecentHigh": -31.57062094597246,
+      "recentHigh": 227.49000549316406,
+      "recentLow": 155.6699981689453,
+      "recentLowDate": "2026-12-14T05:00:00Z",
+      "hasNegativeTrailingEarnings": false,
+      "sectorAveragePe": 25.44,
+      "isSectorInFavor": false,
+      "hchState": "CONFIRMED",
+      "doubleTopBottomPattern": "DOUBLE_BOTTOM",
+      "tripleTopBottomPattern": "NONE",
+      "stockVolatilityRatio": 0.15039736777036383,
+      "percentFromYearHigh": -26.875905715992282,
+      "nearestSupportPercent": 32.9906840211728,
+      "candlestickPattern": "DOJI",
+      "macdHistogram": -4.416966867289242,
+      "shortTermBullish": false,
+      "declineAccelerating": false,
+      "momentumPriceDivergence": "NONE",
+      "shortTermFlagPattern": "NONE",
+      "longTermFlagPattern": "NONE",
+      "consolidatedBearishMonthsCount": 3,
+      "combinedScore": 32.5,
+      "rewardScore": 15.0,
+      "riskScore": 40.0,
+      "ratingOutOf10": 3,
+      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (45). Riesgo (volatilidad): volatilidad propia 0.15x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 43% de su media, MACD bajista.",
+      "penaltyWarnings": [
+        "Patrón de Hombro-Cabeza-Hombro Confirmado (11 nov 2024, 9 dic 2024, 12 may 2025) -15"
+      ],
+      "bonusWarnings": [
+        "Patrón de Doble Suelo Detectado (11 may 2026 y 22 jun 2026) +10",
+        "Ha caído bastante menos que su propio sector (49.1 puntos de diferencia)"
+      ],
+      "factors": [
+        {
+          "label": "Macrotendencia",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "Tendencia (corto plazo, 3 meses)",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "RSI",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Valoración PER",
+          "grade": "UNKNOWN",
+          "valueText": "—"
+        },
+        {
+          "label": "Riesgo (volatilidad)",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Giro",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Volumen / MACD",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        }
+      ],
+      "rewardBreakdown": [
+        "RSI (peso 15%): RSI en zona neutra (45) → valor 1.0 × 15% = +15.00 pts",
+        "Valoración PER (peso 15%): sin dato, no puntúa",
+        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.15x lo habitual → valor 0.0 × 15% = +0.00 pts",
+        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
+        "PUNTUACIÓN TOTAL (0-100) = (-0.25 + 1) × 50 = 37.5"
+      ],
+      "riskBreakdown": [
+        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
+        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
+        "Volumen / MACD (peso 10%): volumen 43% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Patrón de Hombro-Cabeza-Hombro Confirmado (11 nov 2024, 9 dic 2024, 12 may 2025) -15; Patrón de Doble Suelo Detectado (11 may 2026 y 22 jun 2026) +10; Ha caído bastante menos que su propio sector (49.1 puntos de diferencia) → 37.5 pasa a 32.5",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -6872,7 +6853,7 @@
       "sectorEtf": "XLV",
       "sectorName": "Salud",
       "indexName": "NASDAQ100",
-      "rsi14": 70.12041549032956,
+      "rsi14": 70.12041527476921,
       "volumeRatio": 0.4715044940115369,
       "dailyVolumeRatio": 0.3142994956201728,
       "isUptrend": false,
@@ -6885,8 +6866,8 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.25283171208152705,
       "percentFromYearHigh": -2.6217228464419478,
-      "nearestSupportPercent": 30.72514582935743,
-      "macdHistogram": 17.711775764761455,
+      "nearestSupportPercent": 30.725147772292623,
+      "macdHistogram": 17.71177554765616,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -6955,41 +6936,60 @@
       ]
     },
     {
-      "symbol": "MPWR",
-      "name": "Monolithic Power Systems",
-      "sectorEtf": "SMH",
-      "sectorName": "Semiconductores",
+      "symbol": "LIN",
+      "name": "Linde plc",
+      "sectorEtf": "XLB",
+      "sectorName": "Materiales",
       "indexName": "NASDAQ100",
-      "rsi14": 55.42424947332336,
-      "volumeRatio": 0.685602639485374,
-      "dailyVolumeRatio": 0.416140617530613,
+      "rsi14": 54.01978552586982,
+      "volumeRatio": 0.49863285818923697,
+      "dailyVolumeRatio": 0.2746994255867483,
       "isUptrend": false,
-      "isBuyOpportunity": false,
-      "stockPe": 79.73,
+      "isBuyOpportunity": true,
+      "exhaustionConfidence": 85,
+      "exhaustionReasons": [
+        "Caída de 16.9%% desde el máximo reciente (2026-07-06T04:00:00Z)",
+        "Mínimos ascendentes tras el suelo del 2026-09-14T04:00:00Z (la presión vendedora se agota)",
+        "Volumen en aumento durante la recuperación (posible acumulación)",
+        "Ya recuperado un 72% del camino hacia la próxima resistencia (532.85)"
+      ],
+      "declinePercentFromRecentHigh": -16.87601383990038,
+      "nextResistanceTarget": 532.8493666174718,
+      "recentHigh": 544.7295840380277,
+      "recentLow": 452.8009440457384,
+      "recentLowDate": "2026-09-14T04:00:00Z",
+      "recoveryProgressToResistancePercent": 71.79285127877945,
+      "stockPe": 33.89,
       "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 25.44,
+      "sectorAveragePe": 17.59,
       "isSectorInFavor": false,
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 1.0381159079812345,
-      "percentFromYearHigh": -15.464089194502078,
-      "nearestResistancePercent": 4.0067659674389615,
-      "marketTrap": "BULL_TRAP",
-      "macdHistogram": 21.924602870255328,
+      "stockVolatilityRatio": 0.7258133630116335,
+      "percentFromYearHigh": -6.32600028236216,
+      "nearestSupportPercent": 8.812391979168972,
+      "nearestResistancePercent": 4.4249863973863715,
+      "candlestickPattern": "DOJI",
+      "macdHistogram": 0.18766729191340037,
       "shortTermBullish": false,
       "declineAccelerating": false,
+      "deathCrossDate": "2026-12-24T14:30:00Z",
       "momentumPriceDivergence": "NONE",
       "shortTermFlagPattern": "NONE",
       "longTermFlagPattern": "NONE",
       "consolidatedBearishMonthsCount": 2,
       "combinedScore": 30.0,
-      "rewardScore": 15.0,
-      "riskScore": 55.0,
+      "rewardScore": 30.0,
+      "riskScore": 40.0,
       "ratingOutOf10": 3,
-      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (55). Valoración PER: PER 79.7x frente a rango típico del sector 25-35x · deuda sin dato, no incluida. Riesgo (volatilidad): volatilidad propia 1.04x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 69% de su media, MACD alcista.",
-      "penaltyWarnings": [],
-      "bonusWarnings": [],
+      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, pero con agotamiento/giro al alza detectado — no penaliza. RSI: RSI en zona neutra (54). Valoración PER: PER 33.9x frente a rango típico del sector 24-25x · deuda sin dato, no incluida. Riesgo (volatilidad): volatilidad propia 0.73x lo habitual. Giro: agotamiento bajista detectado (posible giro al alza). Volumen / MACD: volumen 50% de su media, MACD alcista.",
+      "penaltyWarnings": [
+        "SMA20 cruza por debajo de la SMA50 (24 dic 2026) -15"
+      ],
+      "bonusWarnings": [
+        "Ha caído bastante menos que su propio sector (24.8 puntos de diferencia)"
+      ],
       "factors": [
         {
           "label": "Macrotendencia",
@@ -6998,8 +6998,8 @@
         },
         {
           "label": "Tendencia (corto plazo, 3 meses)",
-          "grade": "BAD",
-          "valueText": "-1.0"
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
         },
         {
           "label": "RSI",
@@ -7018,8 +7018,8 @@
         },
         {
           "label": "Giro",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
+          "grade": "GOOD",
+          "valueText": "+1.0"
         },
         {
           "label": "Volumen / MACD",
@@ -7028,16 +7028,17 @@
         }
       ],
       "rewardBreakdown": [
-        "RSI (peso 15%): RSI en zona neutra (55) → valor 1.0 × 15% = +15.00 pts",
-        "Riesgo (volatilidad) (peso 15%): volatilidad propia 1.04x lo habitual → valor 0.0 × 15% = +0.00 pts",
-        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
-        "PUNTUACIÓN TOTAL (0-100) = (-0.40 + 1) × 50 = 30.0"
+        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, pero con agotamiento/giro al alza detectado — no penaliza → valor 0.0 × 15% = +0.00 pts",
+        "RSI (peso 15%): RSI en zona neutra (54) → valor 1.0 × 15% = +15.00 pts",
+        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.73x lo habitual → valor 0.0 × 15% = +0.00 pts",
+        "Giro (peso 15%): agotamiento bajista detectado (posible giro al alza) → valor 1.0 × 15% = +15.00 pts",
+        "PUNTUACIÓN TOTAL (0-100) = (-0.10 + 1) × 50 = 45.0"
       ],
       "riskBreakdown": [
         "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
-        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
-        "Valoración PER (peso 15%): PER 79.7x frente a rango típico del sector 25-35x · deuda sin dato, no incluida → valor -1.0 × 15% = -15.00 pts",
-        "Volumen / MACD (peso 10%): volumen 69% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
+        "Valoración PER (peso 15%): PER 33.9x frente a rango típico del sector 24-25x · deuda sin dato, no incluida → valor -1.0 × 15% = -15.00 pts",
+        "Volumen / MACD (peso 10%): volumen 50% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): SMA20 cruza por debajo de la SMA50 (24 dic 2026) -15; Ha caído bastante menos que su propio sector (24.8 puntos de diferencia) → 45.0 pasa a 30.0",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -7047,7 +7048,7 @@
       "sectorEtf": "XLV",
       "sectorName": "Salud",
       "indexName": "NASDAQ100",
-      "rsi14": 59.52153640907028,
+      "rsi14": 59.521537712610865,
       "volumeRatio": 0.7432610753370045,
       "dailyVolumeRatio": 0.240413043688991,
       "isUptrend": false,
@@ -7067,9 +7068,9 @@
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 1.0541249921309699,
+      "stockVolatilityRatio": 1.0541254212580111,
       "percentFromYearHigh": -7.36023591278531,
-      "macdHistogram": -0.38613670346327567,
+      "macdHistogram": -0.3861366885259869,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "deathCrossDate": "2026-12-28T14:30:00Z",
@@ -7146,7 +7147,7 @@
       "sectorEtf": "XLK",
       "sectorName": "Tecnología",
       "indexName": "NASDAQ100",
-      "rsi14": 57.46574347612718,
+      "rsi14": 57.46574294712273,
       "volumeRatio": 0.4347556910181922,
       "dailyVolumeRatio": 0.2601535311531318,
       "isUptrend": false,
@@ -7160,7 +7161,7 @@
       "stockVolatilityRatio": 0.29148081009486426,
       "percentFromYearHigh": -10.34815693654625,
       "nearestResistancePercent": 11.296315583768553,
-      "macdHistogram": 0.9779052530785108,
+      "macdHistogram": 0.9779055024916659,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -7336,7 +7337,7 @@
       "sectorEtf": "SMH",
       "sectorName": "Semiconductores",
       "indexName": "NASDAQ100",
-      "rsi14": 48.212411250341496,
+      "rsi14": 48.212410995217624,
       "volumeRatio": 0.7675336400879119,
       "dailyVolumeRatio": 0.2840354073768186,
       "isUptrend": false,
@@ -7362,7 +7363,7 @@
       "stockVolatilityRatio": 0.39000893600806325,
       "percentFromYearHigh": -34.508383904126774,
       "nearestResistancePercent": 51.71246704818425,
-      "macdHistogram": -0.0018488411214501177,
+      "macdHistogram": -0.0018488003136103437,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -7439,7 +7440,7 @@
       "sectorEtf": "SMH",
       "sectorName": "Semiconductores",
       "indexName": "NASDAQ100",
-      "rsi14": 59.33757266620733,
+      "rsi14": 59.33757582772169,
       "volumeRatio": 0.6221491286089491,
       "dailyVolumeRatio": 0.27860937793642443,
       "isUptrend": false,
@@ -7460,9 +7461,9 @@
       "hchState": "CONFIRMED",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.6597399618811648,
+      "stockVolatilityRatio": 0.6597400340928025,
       "percentFromYearHigh": -17.930380062010254,
-      "macdHistogram": 8.916921780536633,
+      "macdHistogram": 8.916921550180149,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "goldenCrossDate": "2026-12-21T14:30:00Z",
@@ -7647,7 +7648,7 @@
       "sectorEtf": "XLK",
       "sectorName": "Tecnología",
       "indexName": "NASDAQ100",
-      "rsi14": 38.82713633586818,
+      "rsi14": 38.82713622686947,
       "volumeRatio": 0.7039773673654282,
       "dailyVolumeRatio": 0.28816687475017644,
       "isUptrend": false,
@@ -7672,10 +7673,10 @@
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.2639330578116126,
-      "percentFromYearHigh": -58.1670025335383,
+      "percentFromYearHigh": -58.16699842004655,
       "nearestSupportPercent": 6.3603670101889245,
       "nearestResistancePercent": 31.773064241997,
-      "macdHistogram": 0.2842343476993534,
+      "macdHistogram": 0.28423379072452093,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -7747,120 +7748,12 @@
       ]
     },
     {
-      "symbol": "ORLY",
-      "name": "O'Reilly Automotive",
-      "sectorEtf": "XLY",
-      "sectorName": "Consumo discrecional",
-      "indexName": "NASDAQ100",
-      "rsi14": 51.6399230644873,
-      "volumeRatio": 0.5637173386492305,
-      "dailyVolumeRatio": 0.35543820452929825,
-      "isUptrend": false,
-      "isBuyOpportunity": false,
-      "exhaustionConfidence": 70,
-      "exhaustionReasons": [
-        "Caída de 13.7%% desde el máximo reciente (2026-11-23T05:00:00Z)",
-        "Mínimos ascendentes tras el suelo del 2026-12-14T05:00:00Z (la presión vendedora se agota)",
-        "Ya recuperado un 68% del camino hacia la próxima resistencia (93.82)"
-      ],
-      "declinePercentFromRecentHigh": -13.731131117844564,
-      "nextResistanceTarget": 93.81999969482422,
-      "recentHigh": 97.37000274658203,
-      "recentLow": 84.0,
-      "recentLowDate": "2026-12-14T05:00:00Z",
-      "recoveryProgressToResistancePercent": 67.5152490779853,
-      "stockPe": 27.8,
-      "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 24.39,
-      "isSectorInFavor": false,
-      "hchState": "FORMING",
-      "doubleTopBottomPattern": "DOUBLE_TOP",
-      "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 1.41616737021404,
-      "percentFromYearHigh": -11.242780617288323,
-      "nearestSupportPercent": 8.738826447053238,
-      "nearestResistancePercent": 3.519808604303962,
-      "marketTrap": "BULL_TRAP",
-      "macdHistogram": 0.12240705431282042,
-      "shortTermBullish": false,
-      "declineAccelerating": false,
-      "deathCrossDate": "2026-12-23T14:30:00Z",
-      "momentumPriceDivergence": "NONE",
-      "shortTermFlagPattern": "NONE",
-      "longTermFlagPattern": "NONE",
-      "consolidatedBearishMonthsCount": 3,
-      "combinedScore": 23.0,
-      "rewardScore": 45.0,
-      "riskScore": 25.0,
-      "ratingOutOf10": 2,
-      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, pero con agotamiento/giro al alza detectado — no penaliza. RSI: RSI en zona neutra (52). Valoración PER: PER 27.8x frente a rango típico del sector 22-30x · deuda sin dato, no incluida. Riesgo (volatilidad): volatilidad propia 1.42x lo habitual. Giro: agotamiento bajista detectado (posible giro al alza). Volumen / MACD: volumen 56% de su media, MACD alcista.",
-      "penaltyWarnings": [
-        "SMA20 cruza por debajo de la SMA50 (23 dic 2026) -15",
-        "Patrón de Doble Techo Detectado (26 ene 2026 y 27 abr 2026) -15",
-        "Patrón de Hombro-Cabeza-Hombro en Formación -7"
-      ],
-      "bonusWarnings": [
-        "Ha caído bastante menos que su propio sector (17.1 puntos de diferencia)"
-      ],
-      "factors": [
-        {
-          "label": "Macrotendencia",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "Tendencia (corto plazo, 3 meses)",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "RSI",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Valoración PER",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Riesgo (volatilidad)",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Giro",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Volumen / MACD",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        }
-      ],
-      "rewardBreakdown": [
-        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, pero con agotamiento/giro al alza detectado — no penaliza → valor 0.0 × 15% = +0.00 pts",
-        "RSI (peso 15%): RSI en zona neutra (52) → valor 1.0 × 15% = +15.00 pts",
-        "Valoración PER (peso 15%): PER 27.8x frente a rango típico del sector 22-30x · deuda sin dato, no incluida → valor 1.0 × 15% = +15.00 pts",
-        "Riesgo (volatilidad) (peso 15%): volatilidad propia 1.42x lo habitual → valor 0.0 × 15% = +0.00 pts",
-        "Giro (peso 15%): agotamiento bajista detectado (posible giro al alza) → valor 1.0 × 15% = +15.00 pts",
-        "PUNTUACIÓN TOTAL (0-100) = (0.20 + 1) × 50 = 60.0"
-      ],
-      "riskBreakdown": [
-        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
-        "Volumen / MACD (peso 10%): volumen 56% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): SMA20 cruza por debajo de la SMA50 (23 dic 2026) -15; Patrón de Doble Techo Detectado (26 ene 2026 y 27 abr 2026) -15; Patrón de Hombro-Cabeza-Hombro en Formación -7; Ha caído bastante menos que su propio sector (17.1 puntos de diferencia) → 60.0 pasa a 23.0",
-        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
-      ]
-    },
-    {
       "symbol": "PEP",
       "name": "PepsiCo",
       "sectorEtf": "XLP",
       "sectorName": "Consumo básico",
       "indexName": "NASDAQ100",
-      "rsi14": 54.59058849564229,
+      "rsi14": 54.59058752560953,
       "volumeRatio": 0.5259403284982552,
       "dailyVolumeRatio": 0.33597444382717134,
       "isUptrend": false,
@@ -7875,7 +7768,7 @@
       "percentFromYearHigh": -14.156678106086812,
       "nearestSupportPercent": 6.837130783759735,
       "nearestResistancePercent": 3.5013265744236444,
-      "macdHistogram": 1.090229573248401,
+      "macdHistogram": 1.0902297281620574,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -7949,7 +7842,7 @@
       "sectorEtf": "SMH",
       "sectorName": "Semiconductores",
       "indexName": "NASDAQ100",
-      "rsi14": 47.85902270990143,
+      "rsi14": 47.859022814029515,
       "volumeRatio": 0.4812089216016013,
       "dailyVolumeRatio": 0.30844579690833956,
       "isUptrend": false,
@@ -7970,8 +7863,8 @@
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.5894686703280115,
-      "percentFromYearHigh": -35.812308121503044,
-      "macdHistogram": -0.797254695821535,
+      "percentFromYearHigh": -35.81230416212688,
+      "macdHistogram": -0.7972547315718908,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -8355,7 +8248,7 @@
       "sectorEtf": "XLE",
       "sectorName": "Energía",
       "indexName": "NASDAQ100",
-      "rsi14": 42.67485956595985,
+      "rsi14": 42.674860211545905,
       "volumeRatio": 0.5852350818324256,
       "dailyVolumeRatio": 0.38174932212048573,
       "isUptrend": false,
@@ -8379,10 +8272,10 @@
       "hchState": "CONFIRMED",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.3284801700820106,
+      "stockVolatilityRatio": 0.32848014582860235,
       "percentFromYearHigh": -30.029242117797057,
       "nearestResistancePercent": 35.54360680904682,
-      "macdHistogram": -0.4811322608209121,
+      "macdHistogram": -0.481132290975415,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -8558,7 +8451,7 @@
       "sectorEtf": "XLE",
       "sectorName": "Energía",
       "indexName": "NASDAQ100",
-      "rsi14": 45.46253155935815,
+      "rsi14": 45.46253142306932,
       "volumeRatio": 0.5134829856580416,
       "dailyVolumeRatio": 0.31513489972655945,
       "isUptrend": false,
@@ -8570,11 +8463,11 @@
         "Ya recuperado un 28% del camino hacia la próxima resistencia (210.21)"
       ],
       "declinePercentFromRecentHigh": -25.19692557037313,
-      "nextResistanceTarget": 210.2095515889548,
+      "nextResistanceTarget": 210.20954811978382,
       "recentHigh": 215.48579877295063,
       "recentLow": 161.19000244140625,
       "recentLowDate": "2026-12-14T05:00:00Z",
-      "recoveryProgressToResistancePercent": 28.19281757127466,
+      "recoveryProgressToResistancePercent": 28.192819566513567,
       "hasNegativeTrailingEarnings": false,
       "sectorAveragePe": 11.1,
       "isSectorInFavor": false,
@@ -8584,8 +8477,8 @@
       "stockVolatilityRatio": 0.2678483642057424,
       "percentFromYearHigh": -18.783513575649845,
       "nearestSupportPercent": 4.104436679568716,
-      "nearestResistancePercent": 20.11288394203336,
-      "macdHistogram": -2.7201180085812537,
+      "nearestResistancePercent": 20.112881959763147,
+      "macdHistogram": -2.720117887000151,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -8662,7 +8555,7 @@
       "sectorEtf": "XLI",
       "sectorName": "Industrial",
       "indexName": "NASDAQ100",
-      "rsi14": 44.09355343933037,
+      "rsi14": 44.09355357167688,
       "volumeRatio": 0.5127161507374365,
       "dailyVolumeRatio": 0.17922663902528255,
       "isUptrend": false,
@@ -8685,7 +8578,7 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.22974255229287913,
       "percentFromYearHigh": -31.29688028375885,
-      "macdHistogram": -0.17642325647839563,
+      "macdHistogram": -0.1764233419520318,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -8860,7 +8753,7 @@
       "sectorEtf": "XLP",
       "sectorName": "Consumo básico",
       "indexName": "NASDAQ100",
-      "rsi14": 52.88991462099963,
+      "rsi14": 52.889914765344,
       "volumeRatio": 0.5512675694841825,
       "dailyVolumeRatio": 0.32597373099726656,
       "isUptrend": false,
@@ -8884,7 +8777,7 @@
       "stockVolatilityRatio": 1.2214294340064245,
       "percentFromYearHigh": -9.56674243455381,
       "nearestSupportPercent": 13.17285832155395,
-      "macdHistogram": -0.01973107138377639,
+      "macdHistogram": -0.01973107535471047,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -9149,7 +9042,7 @@
       "sectorEtf": "SMH",
       "sectorName": "Semiconductores",
       "indexName": "NASDAQ100",
-      "rsi14": 48.76088842114396,
+      "rsi14": 48.76088812991788,
       "volumeRatio": 0.48386690463685383,
       "dailyVolumeRatio": 0.27899197167425793,
       "isUptrend": false,
@@ -9169,11 +9062,11 @@
       "hchState": "NONE",
       "doubleTopBottomPattern": "DOUBLE_TOP",
       "tripleTopBottomPattern": "TRIPLE_TOP",
-      "stockVolatilityRatio": 0.8147179333953344,
+      "stockVolatilityRatio": 0.8147179953728599,
       "percentFromYearHigh": -18.216665159998083,
-      "nearestSupportPercent": 3.7800093207832592,
+      "nearestSupportPercent": 3.7800052788664225,
       "marketTrap": "BEAR_TRAP",
-      "macdHistogram": -3.9930033549387014,
+      "macdHistogram": -3.993003591936057,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -9240,6 +9133,113 @@
         "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 48% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
         "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Patrón de Triple Techo Detectado (11 may 2026, 22 jun 2026 y 2 nov 2026) -20; Ha caído bastante menos que su propio sector (59.9 puntos de diferencia) → 37.5 pasa a 17.5",
+        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
+      ]
+    },
+    {
+      "symbol": "ORLY",
+      "name": "O'Reilly Automotive",
+      "sectorEtf": "XLY",
+      "sectorName": "Consumo discrecional",
+      "indexName": "NASDAQ100",
+      "rsi14": 51.6399230644873,
+      "volumeRatio": 0.5637173386492305,
+      "dailyVolumeRatio": 0.35543820452929825,
+      "isUptrend": false,
+      "isBuyOpportunity": false,
+      "exhaustionConfidence": 70,
+      "exhaustionReasons": [
+        "Caída de 13.7%% desde el máximo reciente (2026-11-23T05:00:00Z)",
+        "Mínimos ascendentes tras el suelo del 2026-12-14T05:00:00Z (la presión vendedora se agota)",
+        "Ya recuperado un 68% del camino hacia la próxima resistencia (93.82)"
+      ],
+      "declinePercentFromRecentHigh": -13.731131117844564,
+      "nextResistanceTarget": 93.81999969482422,
+      "recentHigh": 97.37000274658203,
+      "recentLow": 84.0,
+      "recentLowDate": "2026-12-14T05:00:00Z",
+      "recoveryProgressToResistancePercent": 67.5152490779853,
+      "hasNegativeTrailingEarnings": false,
+      "sectorAveragePe": 24.39,
+      "isSectorInFavor": false,
+      "hchState": "FORMING",
+      "doubleTopBottomPattern": "DOUBLE_TOP",
+      "tripleTopBottomPattern": "NONE",
+      "stockVolatilityRatio": 1.41616737021404,
+      "percentFromYearHigh": -11.242780617288323,
+      "nearestSupportPercent": 8.738826447053238,
+      "nearestResistancePercent": 3.519808604303962,
+      "marketTrap": "BULL_TRAP",
+      "macdHistogram": 0.12240705431282042,
+      "shortTermBullish": false,
+      "declineAccelerating": false,
+      "deathCrossDate": "2026-12-23T14:30:00Z",
+      "momentumPriceDivergence": "NONE",
+      "shortTermFlagPattern": "NONE",
+      "longTermFlagPattern": "NONE",
+      "consolidatedBearishMonthsCount": 3,
+      "combinedScore": 15.5,
+      "rewardScore": 30.0,
+      "riskScore": 25.0,
+      "ratingOutOf10": 2,
+      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, pero con agotamiento/giro al alza detectado — no penaliza. RSI: RSI en zona neutra (52). Riesgo (volatilidad): volatilidad propia 1.42x lo habitual. Giro: agotamiento bajista detectado (posible giro al alza). Volumen / MACD: volumen 56% de su media, MACD alcista.",
+      "penaltyWarnings": [
+        "SMA20 cruza por debajo de la SMA50 (23 dic 2026) -15",
+        "Patrón de Doble Techo Detectado (26 ene 2026 y 27 abr 2026) -15",
+        "Patrón de Hombro-Cabeza-Hombro en Formación -7"
+      ],
+      "bonusWarnings": [
+        "Ha caído bastante menos que su propio sector (17.1 puntos de diferencia)"
+      ],
+      "factors": [
+        {
+          "label": "Macrotendencia",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "Tendencia (corto plazo, 3 meses)",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "RSI",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Valoración PER",
+          "grade": "UNKNOWN",
+          "valueText": "—"
+        },
+        {
+          "label": "Riesgo (volatilidad)",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Giro",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Volumen / MACD",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        }
+      ],
+      "rewardBreakdown": [
+        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, pero con agotamiento/giro al alza detectado — no penaliza → valor 0.0 × 15% = +0.00 pts",
+        "RSI (peso 15%): RSI en zona neutra (52) → valor 1.0 × 15% = +15.00 pts",
+        "Valoración PER (peso 15%): sin dato, no puntúa",
+        "Riesgo (volatilidad) (peso 15%): volatilidad propia 1.42x lo habitual → valor 0.0 × 15% = +0.00 pts",
+        "Giro (peso 15%): agotamiento bajista detectado (posible giro al alza) → valor 1.0 × 15% = +15.00 pts",
+        "PUNTUACIÓN TOTAL (0-100) = (0.05 + 1) × 50 = 52.5"
+      ],
+      "riskBreakdown": [
+        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
+        "Volumen / MACD (peso 10%): volumen 56% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): SMA20 cruza por debajo de la SMA50 (23 dic 2026) -15; Patrón de Doble Techo Detectado (26 ene 2026 y 27 abr 2026) -15; Patrón de Hombro-Cabeza-Hombro en Formación -7; Ha caído bastante menos que su propio sector (17.1 puntos de diferencia) → 52.5 pasa a 15.5",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -9350,7 +9350,7 @@
       "sectorEtf": "XLF",
       "sectorName": "Banca / Finanzas",
       "indexName": "NASDAQ100",
-      "rsi14": 52.876176165082256,
+      "rsi14": 52.87617577186564,
       "volumeRatio": 0.3951417481459563,
       "dailyVolumeRatio": 0.3608180725913994,
       "isUptrend": false,
@@ -9377,7 +9377,7 @@
       "percentFromYearHigh": -8.994013960040416,
       "nearestResistancePercent": 6.819347389203403,
       "candlestickPattern": "DOJI",
-      "macdHistogram": -0.2470043217575295,
+      "macdHistogram": -0.24700429283188985,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "deathCrossDate": "2026-12-15T14:30:00Z",
@@ -9446,6 +9446,114 @@
         "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 40% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
         "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): SMA20 cruza por debajo de la SMA50 (15 dic 2026) -15; Patrón de Hombro-Cabeza-Hombro en Formación -7; Ha caído bastante menos que su propio sector (25.2 puntos de diferencia) → 37.5 pasa a 15.5",
+        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
+      ]
+    },
+    {
+      "symbol": "EXC",
+      "name": "Exelon",
+      "sectorEtf": "XLU",
+      "sectorName": "Utilities",
+      "indexName": "NASDAQ100",
+      "rsi14": 50.201004259388164,
+      "volumeRatio": 0.508986729116652,
+      "dailyVolumeRatio": 0.2873067973921533,
+      "isUptrend": false,
+      "isBuyOpportunity": true,
+      "exhaustionConfidence": 100,
+      "exhaustionReasons": [
+        "Caída de 17.4%% desde el máximo reciente (2026-07-06T04:00:00Z)",
+        "Mínimos ascendentes tras el suelo del 2026-09-21T04:00:00Z (la presión vendedora se agota)",
+        "En el mínimo del 2026-09-21 el RSI llegó a sobreventa (35) — no es el RSI de ahora, que puede ser distinto",
+        "Volumen en aumento durante la recuperación (posible acumulación)",
+        "Ya recuperado un 66% del camino hacia la próxima resistencia (46.67)"
+      ],
+      "declinePercentFromRecentHigh": -17.37063748438948,
+      "nextResistanceTarget": 46.666232252291834,
+      "recentHigh": 47.645640107030594,
+      "recentLow": 39.36928868692143,
+      "recentLowDate": "2026-09-21T04:00:00Z",
+      "recoveryProgressToResistancePercent": 65.65366879396299,
+      "hasNegativeTrailingEarnings": false,
+      "sectorAveragePe": 18.7,
+      "isSectorInFavor": false,
+      "hchState": "FORMING",
+      "doubleTopBottomPattern": "NONE",
+      "tripleTopBottomPattern": "NONE",
+      "stockVolatilityRatio": 0.3076322593971227,
+      "percentFromYearHigh": -10.34150896493218,
+      "nearestResistancePercent": 5.675345139356011,
+      "candlestickPattern": "DOJI",
+      "macdHistogram": 0.04199670245062823,
+      "shortTermBullish": false,
+      "declineAccelerating": false,
+      "deathCrossDate": "2026-12-23T14:30:00Z",
+      "momentumPriceDivergence": "NONE",
+      "shortTermFlagPattern": "NONE",
+      "longTermFlagPattern": "NONE",
+      "consolidatedBearishMonthsCount": 5,
+      "combinedScore": 15.5,
+      "rewardScore": 30.0,
+      "riskScore": 25.0,
+      "ratingOutOf10": 2,
+      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, pero con agotamiento/giro al alza detectado — no penaliza. RSI: RSI en zona neutra (50). Riesgo (volatilidad): volatilidad propia 0.31x lo habitual. Giro: agotamiento bajista detectado (posible giro al alza). Volumen / MACD: volumen 51% de su media, MACD alcista.",
+      "penaltyWarnings": [
+        "SMA20 cruza por debajo de la SMA50 (23 dic 2026) -15",
+        "Tendencia bajista consolidada (5 de los últimos 6 meses en negativo) -15",
+        "Patrón de Hombro-Cabeza-Hombro en Formación -7"
+      ],
+      "bonusWarnings": [
+        "Ha caído bastante menos que su propio sector (22.3 puntos de diferencia)"
+      ],
+      "factors": [
+        {
+          "label": "Macrotendencia",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "Tendencia (corto plazo, 3 meses)",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "RSI",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Valoración PER",
+          "grade": "UNKNOWN",
+          "valueText": "—"
+        },
+        {
+          "label": "Riesgo (volatilidad)",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Giro",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Volumen / MACD",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        }
+      ],
+      "rewardBreakdown": [
+        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, pero con agotamiento/giro al alza detectado — no penaliza → valor 0.0 × 15% = +0.00 pts",
+        "RSI (peso 15%): RSI en zona neutra (50) → valor 1.0 × 15% = +15.00 pts",
+        "Valoración PER (peso 15%): sin dato, no puntúa",
+        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.31x lo habitual → valor 0.0 × 15% = +0.00 pts",
+        "Giro (peso 15%): agotamiento bajista detectado (posible giro al alza) → valor 1.0 × 15% = +15.00 pts",
+        "PUNTUACIÓN TOTAL (0-100) = (0.05 + 1) × 50 = 52.5"
+      ],
+      "riskBreakdown": [
+        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
+        "Volumen / MACD (peso 10%): volumen 51% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): SMA20 cruza por debajo de la SMA50 (23 dic 2026) -15; Tendencia bajista consolidada (5 de los últimos 6 meses en negativo) -15; Patrón de Hombro-Cabeza-Hombro en Formación -7; Ha caído bastante menos que su propio sector (22.3 puntos de diferencia) → 52.5 pasa a 15.5",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -9555,7 +9663,7 @@
       "sectorEtf": "XLI",
       "sectorName": "Industrial",
       "indexName": "NASDAQ100",
-      "rsi14": 53.01839789108027,
+      "rsi14": 53.018398168744106,
       "volumeRatio": 1.0399046986423948,
       "dailyVolumeRatio": 0.34531781763883973,
       "isUptrend": false,
@@ -9575,9 +9683,9 @@
       "hchState": "CONFIRMED",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.32702298942332164,
+      "stockVolatilityRatio": 0.32702299272848007,
       "percentFromYearHigh": -10.079573161784634,
-      "macdHistogram": -0.5922556234890024,
+      "macdHistogram": -0.5922556138970059,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "deathCrossDate": "2026-12-21T14:30:00Z",
@@ -9655,7 +9763,7 @@
       "sectorEtf": "XLP",
       "sectorName": "Consumo básico",
       "indexName": "NASDAQ100",
-      "rsi14": 56.20704957255891,
+      "rsi14": 56.207048231827834,
       "volumeRatio": 0.6714607448129988,
       "dailyVolumeRatio": 0.6007708007396552,
       "isUptrend": false,
@@ -9667,11 +9775,11 @@
         "Ya recuperado un 39% del camino hacia la próxima resistencia (133.69)"
       ],
       "declinePercentFromRecentHigh": -11.017454957432333,
-      "nextResistanceTarget": 133.68839564675815,
+      "nextResistanceTarget": 133.6883928616992,
       "recentHigh": 132.92494468742586,
       "recentLow": 118.27999877929688,
       "recentLowDate": "2026-12-14T05:00:00Z",
-      "recoveryProgressToResistancePercent": 39.26432518449679,
+      "recoveryProgressToResistancePercent": 39.26433228150243,
       "stockPe": 47.54,
       "hasNegativeTrailingEarnings": false,
       "sectorAveragePe": 25.88,
@@ -9679,11 +9787,11 @@
       "hchState": "FORMING",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.5066246655980385,
+      "stockVolatilityRatio": 0.5066247123923935,
       "percentFromYearHigh": -7.608647241577494,
       "nearestSupportPercent": 17.505442234200725,
-      "nearestResistancePercent": 7.52705998381636,
-      "macdHistogram": 0.7462316575175478,
+      "nearestResistancePercent": 7.527057743762554,
+      "macdHistogram": 0.7462317249022279,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "deathCrossDate": "2026-12-28T14:30:00Z",
@@ -9752,115 +9860,6 @@
         "Valoración PER (peso 15%): PER 47.5x frente a rango típico del sector 18-22x · deuda sin dato, no incluida → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 67% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
         "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): SMA20 cruza por debajo de la SMA50 (28 dic 2026) -15; Patrón de Hombro-Cabeza-Hombro en Formación -7; Ha caído bastante menos que su propio sector (14.8 puntos de diferencia) → 30.0 pasa a 8.0",
-        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
-      ]
-    },
-    {
-      "symbol": "EXC",
-      "name": "Exelon",
-      "sectorEtf": "XLU",
-      "sectorName": "Utilities",
-      "indexName": "NASDAQ100",
-      "rsi14": 50.20100499153898,
-      "volumeRatio": 0.508986729116652,
-      "dailyVolumeRatio": 0.2873067973921533,
-      "isUptrend": false,
-      "isBuyOpportunity": true,
-      "exhaustionConfidence": 100,
-      "exhaustionReasons": [
-        "Caída de 17.4%% desde el máximo reciente (2026-07-06T04:00:00Z)",
-        "Mínimos ascendentes tras el suelo del 2026-09-21T04:00:00Z (la presión vendedora se agota)",
-        "En el mínimo del 2026-09-21 el RSI llegó a sobreventa (35) — no es el RSI de ahora, que puede ser distinto",
-        "Volumen en aumento durante la recuperación (posible acumulación)",
-        "Ya recuperado un 66% del camino hacia la próxima resistencia (46.67)"
-      ],
-      "declinePercentFromRecentHigh": -17.37063748438948,
-      "nextResistanceTarget": 46.666232252291834,
-      "recentHigh": 47.645640107030594,
-      "recentLow": 39.36928868692143,
-      "recentLowDate": "2026-09-21T04:00:00Z",
-      "recoveryProgressToResistancePercent": 65.65366879396299,
-      "stockPe": 17.19,
-      "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 18.7,
-      "isSectorInFavor": false,
-      "hchState": "FORMING",
-      "doubleTopBottomPattern": "NONE",
-      "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.3076322593971227,
-      "percentFromYearHigh": -10.34150896493218,
-      "nearestResistancePercent": 5.675345139356011,
-      "candlestickPattern": "DOJI",
-      "macdHistogram": 0.04199667046917712,
-      "shortTermBullish": false,
-      "declineAccelerating": false,
-      "deathCrossDate": "2026-12-23T14:30:00Z",
-      "momentumPriceDivergence": "NONE",
-      "shortTermFlagPattern": "NONE",
-      "longTermFlagPattern": "NONE",
-      "consolidatedBearishMonthsCount": 5,
-      "combinedScore": 8.0,
-      "rewardScore": 30.0,
-      "riskScore": 40.0,
-      "ratingOutOf10": 1,
-      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, pero con agotamiento/giro al alza detectado — no penaliza. RSI: RSI en zona neutra (50). Valoración PER: PER 17.2x frente a rango típico del sector 15-16x · deuda sin dato, no incluida. Riesgo (volatilidad): volatilidad propia 0.31x lo habitual. Giro: agotamiento bajista detectado (posible giro al alza). Volumen / MACD: volumen 51% de su media, MACD alcista.",
-      "penaltyWarnings": [
-        "SMA20 cruza por debajo de la SMA50 (23 dic 2026) -15",
-        "Tendencia bajista consolidada (5 de los últimos 6 meses en negativo) -15",
-        "Patrón de Hombro-Cabeza-Hombro en Formación -7"
-      ],
-      "bonusWarnings": [
-        "Ha caído bastante menos que su propio sector (22.3 puntos de diferencia)"
-      ],
-      "factors": [
-        {
-          "label": "Macrotendencia",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "Tendencia (corto plazo, 3 meses)",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "RSI",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Valoración PER",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "Riesgo (volatilidad)",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Giro",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Volumen / MACD",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        }
-      ],
-      "rewardBreakdown": [
-        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, pero con agotamiento/giro al alza detectado — no penaliza → valor 0.0 × 15% = +0.00 pts",
-        "RSI (peso 15%): RSI en zona neutra (50) → valor 1.0 × 15% = +15.00 pts",
-        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.31x lo habitual → valor 0.0 × 15% = +0.00 pts",
-        "Giro (peso 15%): agotamiento bajista detectado (posible giro al alza) → valor 1.0 × 15% = +15.00 pts",
-        "PUNTUACIÓN TOTAL (0-100) = (-0.10 + 1) × 50 = 45.0"
-      ],
-      "riskBreakdown": [
-        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
-        "Valoración PER (peso 15%): PER 17.2x frente a rango típico del sector 15-16x · deuda sin dato, no incluida → valor -1.0 × 15% = -15.00 pts",
-        "Volumen / MACD (peso 10%): volumen 51% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): SMA20 cruza por debajo de la SMA50 (23 dic 2026) -15; Tendencia bajista consolidada (5 de los últimos 6 meses en negativo) -15; Patrón de Hombro-Cabeza-Hombro en Formación -7; Ha caído bastante menos que su propio sector (22.3 puntos de diferencia) → 45.0 pasa a 8.0",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -9970,7 +9969,7 @@
       "sectorEtf": "XLU",
       "sectorName": "Utilities",
       "indexName": "NASDAQ100",
-      "rsi14": 52.366581800880205,
+      "rsi14": 52.36658213093674,
       "volumeRatio": 0.6514020309066151,
       "dailyVolumeRatio": 0.25757552839972336,
       "isUptrend": false,
@@ -9999,7 +9998,7 @@
       "nearestSupportPercent": 3.788357880170584,
       "nearestResistancePercent": 3.51496299838516,
       "marketTrap": "BEAR_TRAP",
-      "macdHistogram": 0.11286835340434276,
+      "macdHistogram": 0.11286831505966755,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "deathCrossDate": "2026-12-15T14:30:00Z",
@@ -10080,7 +10079,7 @@
       "sectorEtf": "XLC",
       "sectorName": "Comunicación / Medios",
       "indexName": "NASDAQ100",
-      "rsi14": 58.77212697534019,
+      "rsi14": 58.772126534608134,
       "volumeRatio": 0.4225961025571402,
       "dailyVolumeRatio": 0.3649307085013384,
       "isUptrend": false,
@@ -10104,7 +10103,7 @@
       "stockVolatilityRatio": 0.33861260202132754,
       "percentFromYearHigh": -6.431312728868331,
       "nearestSupportPercent": 28.49859631722134,
-      "macdHistogram": 9.244028705402293,
+      "macdHistogram": 9.244028879094195,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "goldenCrossDate": "2026-12-21T14:30:00Z",
@@ -10183,7 +10182,7 @@
       "sectorEtf": "SMH",
       "sectorName": "Semiconductores",
       "indexName": "NASDAQ100",
-      "rsi14": 44.65109485079157,
+      "rsi14": 44.651094925229984,
       "volumeRatio": 0.6161085693285255,
       "dailyVolumeRatio": 0.3968682505399568,
       "isUptrend": false,
@@ -10212,7 +10211,7 @@
       "percentFromYearHigh": -29.709819490145556,
       "nearestSupportPercent": 11.660194582739729,
       "nearestResistancePercent": 34.25777002231274,
-      "macdHistogram": -27.819612656633552,
+      "macdHistogram": -27.819612672458128,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -10278,110 +10277,6 @@
         "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
         "Volumen / MACD (peso 10%): volumen 62% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
         "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Ha caído bastante menos que su propio sector (63.9 puntos de diferencia); Patrón de Bandera Alcista a Largo Plazo +10 → 60.0 pasa a 70.0",
-        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
-      ]
-    },
-    {
-      "symbol": "CRWD",
-      "name": "CrowdStrike",
-      "sectorEtf": "XLK",
-      "sectorName": "Tecnología",
-      "indexName": "NASDAQ100",
-      "rsi14": 57.99740216143455,
-      "volumeRatio": 0.4966626147458741,
-      "dailyVolumeRatio": 0.2891390827382084,
-      "isUptrend": true,
-      "trendQuality": 0.8761910195285452,
-      "yearChangePercent": 120.37781334844007,
-      "aboveTrendSma": true,
-      "isBuyOpportunity": false,
-      "exhaustionConfidence": 60,
-      "exhaustionReasons": [
-        "Caída de 32.2%% desde el máximo reciente (2026-10-05T04:00:00Z)",
-        "Mínimos ascendentes tras el suelo del 2026-11-23T05:00:00Z (la presión vendedora se agota)",
-        "Volumen en aumento durante la recuperación (posible acumulación)"
-      ],
-      "declinePercentFromRecentHigh": -32.15791366478068,
-      "recentHigh": 286.989990234375,
-      "recentLow": 194.6999969482422,
-      "recentLowDate": "2026-11-23T05:00:00Z",
-      "hasNegativeTrailingEarnings": false,
-      "sectorAveragePe": 25.44,
-      "isSectorInFavor": false,
-      "hchState": "NONE",
-      "doubleTopBottomPattern": "NONE",
-      "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.45722162586694703,
-      "percentFromYearHigh": -9.655386040624036,
-      "macdHistogram": -1.510336974541211,
-      "shortTermBullish": false,
-      "declineAccelerating": false,
-      "goldenCrossDate": "2026-12-22T14:30:00Z",
-      "momentumPriceDivergence": "NONE",
-      "shortTermFlagPattern": "NONE",
-      "longTermFlagPattern": "NONE",
-      "consolidatedBearishMonthsCount": 3,
-      "combinedScore": 67.5,
-      "rewardScore": 15.0,
-      "riskScore": 40.0,
-      "ratingOutOf10": 7,
-      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): tendencia bajista en los últimos 3 meses, sin señales de giro. RSI: RSI en zona neutra (58). Riesgo (volatilidad): volatilidad propia 0.46x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 50% de su media, MACD bajista.",
-      "penaltyWarnings": [],
-      "bonusWarnings": [
-        "Supera claramente al S&P 500 en el último año (+111.1 puntos) +10",
-        "Ha caído bastante menos que su propio sector (49.7 puntos de diferencia)",
-        "Cruz dorada (22 dic 2026): SMA20 cruza por encima de la SMA50 +10",
-        "Tendencia alcista clara confirmada (largo plazo, 52 semanas) +10"
-      ],
-      "factors": [
-        {
-          "label": "Macrotendencia",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "Tendencia (corto plazo, 3 meses)",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        },
-        {
-          "label": "RSI",
-          "grade": "GOOD",
-          "valueText": "+1.0"
-        },
-        {
-          "label": "Valoración PER",
-          "grade": "UNKNOWN",
-          "valueText": "—"
-        },
-        {
-          "label": "Riesgo (volatilidad)",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Giro",
-          "grade": "NEUTRAL",
-          "valueText": "0.0"
-        },
-        {
-          "label": "Volumen / MACD",
-          "grade": "BAD",
-          "valueText": "-1.0"
-        }
-      ],
-      "rewardBreakdown": [
-        "RSI (peso 15%): RSI en zona neutra (58) → valor 1.0 × 15% = +15.00 pts",
-        "Valoración PER (peso 15%): sin dato, no puntúa",
-        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.46x lo habitual → valor 0.0 × 15% = +0.00 pts",
-        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
-        "PUNTUACIÓN TOTAL (0-100) = (-0.25 + 1) × 50 = 37.5"
-      ],
-      "riskBreakdown": [
-        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
-        "Tendencia (corto plazo, 3 meses) (peso 15%): tendencia bajista en los últimos 3 meses, sin señales de giro → valor -1.0 × 15% = -15.00 pts",
-        "Volumen / MACD (peso 10%): volumen 50% de su media, MACD bajista → valor -1.0 × 10% = -10.00 pts",
-        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+111.1 puntos) +10; Ha caído bastante menos que su propio sector (49.7 puntos de diferencia); Cruz dorada (22 dic 2026): SMA20 cruza por encima de la SMA50 +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) +10 → 37.5 pasa a 67.5",
         "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
       ]
     },
@@ -10485,11 +10380,11 @@
       "sectorEtf": "XLI",
       "sectorName": "Industrial",
       "indexName": "NASDAQ100",
-      "rsi14": 53.37395407553114,
+      "rsi14": 53.3739545096584,
       "volumeRatio": 0.5058089186705962,
       "dailyVolumeRatio": 0.32034320941012684,
       "isUptrend": true,
-      "trendQuality": 0.7389937703394585,
+      "trendQuality": 0.738993844703882,
       "yearChangePercent": 43.21567984114262,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
@@ -10511,10 +10406,10 @@
       "hchState": "NONE",
       "doubleTopBottomPattern": "NONE",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.3897718639037907,
+      "stockVolatilityRatio": 0.38977189977326415,
       "percentFromYearHigh": -6.5466171235466,
       "nearestResistancePercent": 6.63313318126365,
-      "macdHistogram": -0.3172646051346173,
+      "macdHistogram": -0.3172645734703532,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "deathCrossDate": "2026-12-17T14:30:00Z",
@@ -10594,7 +10489,7 @@
       "sectorEtf": "SMH",
       "sectorName": "Semiconductores",
       "indexName": "NASDAQ100",
-      "rsi14": 36.60251334511802,
+      "rsi14": 36.60251373715143,
       "volumeRatio": 0.8220638942030022,
       "dailyVolumeRatio": 0.42373246379218676,
       "isUptrend": false,
@@ -10607,11 +10502,11 @@
         "Ya recuperado un 20% del camino hacia la próxima resistencia (234.87)"
       ],
       "declinePercentFromRecentHigh": -51.33377068604973,
-      "nextResistanceTarget": 234.87368386426866,
+      "nextResistanceTarget": 234.87367585496244,
       "recentHigh": 242.98163565777512,
       "recentLow": 118.25,
       "recentLowDate": "2026-12-14T05:00:00Z",
-      "recoveryProgressToResistancePercent": 20.23603210046277,
+      "recoveryProgressToResistancePercent": 20.236033490202686,
       "stockPe": 15.24,
       "hasNegativeTrailingEarnings": false,
       "sectorAveragePe": 25.44,
@@ -10621,8 +10516,8 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.6034540923741792,
       "percentFromYearHigh": -41.62109999814852,
-      "nearestResistancePercent": 65.5789028961117,
-      "macdHistogram": -6.621799993249672,
+      "nearestResistancePercent": 65.57889724979104,
+      "macdHistogram": -6.621800018796716,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -10696,11 +10591,11 @@
       "sectorEtf": "XLK",
       "sectorName": "Tecnología",
       "indexName": "NASDAQ100",
-      "rsi14": 66.16156548589046,
+      "rsi14": 66.16156549537415,
       "volumeRatio": 1.0878705099356294,
       "dailyVolumeRatio": 0.2924994666827096,
       "isUptrend": true,
-      "trendQuality": 0.5061502355014371,
+      "trendQuality": 0.5061502467537938,
       "yearChangePercent": 81.28152051303672,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
@@ -10713,7 +10608,7 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.8964617336634657,
       "percentFromYearHigh": -1.3211944885668994,
-      "macdHistogram": 2.848869046534044,
+      "macdHistogram": 2.8488689714446953,
       "shortTermBullish": false,
       "declineAccelerating": false,
       "goldenCrossDate": "2026-12-16T14:30:00Z",
@@ -10792,12 +10687,12 @@
       "sectorEtf": "XLI",
       "sectorName": "Industrial",
       "indexName": "NASDAQ100",
-      "rsi14": 67.081763114431,
+      "rsi14": 67.08176399041383,
       "volumeRatio": 0.6426026176144117,
       "dailyVolumeRatio": 0.3434320397436201,
       "isUptrend": true,
-      "trendQuality": 0.6959982988097001,
-      "yearChangePercent": 23.440955527817916,
+      "trendQuality": 0.6959983275092747,
+      "yearChangePercent": 23.440970093732542,
       "aboveTrendSma": true,
       "isBuyOpportunity": false,
       "hasNegativeTrailingEarnings": false,
@@ -10808,7 +10703,7 @@
       "tripleTopBottomPattern": "NONE",
       "stockVolatilityRatio": 0.28379691261151435,
       "percentFromYearHigh": -2.4356705552749887,
-      "macdHistogram": 0.9957571593048193,
+      "macdHistogram": 0.9957570114123797,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -10878,12 +10773,105 @@
       ]
     },
     {
+      "symbol": "CCEP",
+      "name": "Coca-Cola Europacific Partners",
+      "sectorEtf": "XLP",
+      "sectorName": "Consumo básico",
+      "indexName": "NASDAQ100",
+      "rsi14": 62.80317670615672,
+      "volumeRatio": 0.5992997761579522,
+      "dailyVolumeRatio": 0.25714700171840477,
+      "isUptrend": true,
+      "trendQuality": 0.7044597902131613,
+      "yearChangePercent": 34.64004017970923,
+      "aboveTrendSma": true,
+      "isBuyOpportunity": false,
+      "hasNegativeTrailingEarnings": false,
+      "sectorAveragePe": 25.88,
+      "isSectorInFavor": false,
+      "hchState": "NONE",
+      "doubleTopBottomPattern": "NONE",
+      "tripleTopBottomPattern": "NONE",
+      "stockVolatilityRatio": 0.23820670305340405,
+      "percentFromYearHigh": -5.218662285914761,
+      "nearestSupportPercent": 24.70960421050338,
+      "candlestickPattern": "SHOOTING_STAR",
+      "macdHistogram": 0.19883621060540335,
+      "shortTermBullish": true,
+      "declineAccelerating": false,
+      "momentumPriceDivergence": "NONE",
+      "shortTermFlagPattern": "NONE",
+      "longTermFlagPattern": "NONE",
+      "consolidatedBearishMonthsCount": 2,
+      "combinedScore": 65.0,
+      "rewardScore": 15.0,
+      "riskScore": 25.0,
+      "ratingOutOf10": 7,
+      "summary": "Macrotendencia: sector rezagado frente al mercado. Tendencia (corto plazo, 3 meses): alcista en los últimos 3 meses, coincide con la tendencia alcista de largo plazo (52 semanas) — puntúa solo ahí, para no contar dos veces. RSI: RSI en zona neutra (63). Riesgo (volatilidad): volatilidad propia 0.24x lo habitual. Giro: sin señal de giro clara. Volumen / MACD: volumen 60% de su media, MACD alcista.",
+      "penaltyWarnings": [],
+      "bonusWarnings": [
+        "Supera claramente al S&P 500 en el último año (+25.3 puntos) +10",
+        "Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10"
+      ],
+      "factors": [
+        {
+          "label": "Macrotendencia",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        },
+        {
+          "label": "Tendencia (corto plazo, 3 meses)",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "RSI",
+          "grade": "GOOD",
+          "valueText": "+1.0"
+        },
+        {
+          "label": "Valoración PER",
+          "grade": "UNKNOWN",
+          "valueText": "—"
+        },
+        {
+          "label": "Riesgo (volatilidad)",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Giro",
+          "grade": "NEUTRAL",
+          "valueText": "0.0"
+        },
+        {
+          "label": "Volumen / MACD",
+          "grade": "BAD",
+          "valueText": "-1.0"
+        }
+      ],
+      "rewardBreakdown": [
+        "Tendencia (corto plazo, 3 meses) (peso 15%): alcista en los últimos 3 meses, coincide con la tendencia alcista de largo plazo (52 semanas) — puntúa solo ahí, para no contar dos veces → valor 0.0 × 15% = +0.00 pts",
+        "RSI (peso 15%): RSI en zona neutra (63) → valor 1.0 × 15% = +15.00 pts",
+        "Valoración PER (peso 15%): sin dato, no puntúa",
+        "Riesgo (volatilidad) (peso 15%): volatilidad propia 0.24x lo habitual → valor 0.0 × 15% = +0.00 pts",
+        "Giro (peso 15%): sin señal de giro clara → valor 0.0 × 15% = +0.00 pts",
+        "PUNTUACIÓN TOTAL (0-100) = (-0.10 + 1) × 50 = 45.0"
+      ],
+      "riskBreakdown": [
+        "Macrotendencia (peso 15%): sector rezagado frente al mercado → valor -1.0 × 15% = -15.00 pts",
+        "Volumen / MACD (peso 10%): volumen 60% de su media, MACD alcista → valor -1.0 × 10% = -10.00 pts",
+        "PENALIZACIONES/BONOS APARTE (no forman parte de las 7 categorías): Supera claramente al S&P 500 en el último año (+25.3 puntos) +10; Tendencia alcista clara confirmada (largo plazo, 52 semanas) — incluye la de corto plazo (3 meses), que coincide +10 → 45.0 pasa a 65.0",
+        "Nota: el Riesgo aquí es la suma de las categorías con contribución negativa, en valor absoluto — no un cálculo aparte."
+      ]
+    },
+    {
       "symbol": "CMCSA",
       "name": "Comcast",
       "sectorEtf": "XLC",
       "sectorName": "Comunicación / Medios",
       "indexName": "NASDAQ100",
-      "rsi14": 61.62497916861372,
+      "rsi14": 61.62497938557754,
       "volumeRatio": 0.5610396835670642,
       "dailyVolumeRatio": 0.30747011182996065,
       "isUptrend": false,
@@ -10897,7 +10885,7 @@
       "stockVolatilityRatio": 0.2135000646929313,
       "percentFromYearHigh": -12.755994471853521,
       "nearestResistancePercent": 13.91125932354324,
-      "macdHistogram": 0.5471967315783524,
+      "macdHistogram": 0.5471967304123051,
       "shortTermBullish": true,
       "declineAccelerating": false,
       "momentumPriceDivergence": "NONE",
@@ -10971,7 +10959,7 @@
       "sectorEtf": "XLC",
       "sectorName": "Comunicación / Medios",
       "indexName": "NASDAQ100",
-      "rsi14": 48.68607415000822,
+      "rsi14": 48.68607435691233,
       "volumeRatio": 0.44785335811394766,
       "dailyVolumeRatio": 0.35097431805877255,
       "isUptrend": false,
@@ -10994,13 +10982,13 @@
       "hchState": "FORMING",
       "doubleTopBottomPattern": "DOUBLE_BOTTOM",
       "tripleTopBottomPattern": "NONE",
-      "stockVolatilityRatio": 0.49673825547723033,
-      "percentFromYearHigh": -20.11061437157183,
-      "nearestSupportPercent": 24.69016548393047,
+      "stockVolatilityRatio": 0.4967382996631516,
+      "percentFromYearHigh": -20.110609334835623,
+      "nearestSupportPercent": 24.690165944146834,
       "nearestResistancePercent": 9.625995033541383,
       "candlestickPattern": "DOJI",
       "marketTrap": "BULL_TRAP",
-      "macdHistogram": -1.0320118931780482,
+      "macdHistogram": -1.0320119613700407,
       "shortTermBullish": false,
       "declineAccelerating": true,
       "momentumPriceDivergence": "NONE",
